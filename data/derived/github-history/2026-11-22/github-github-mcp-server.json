@@ -1,0 +1,25 @@
+{
+  "id": "github-github-mcp-server",
+  "fetchedAt": "2026-11-22T13:44:15.230Z",
+  "stars": 34668,
+  "forks": 5398,
+  "watchers": 414,
+  "openIssues": 455,
+  "language": "Go",
+  "license": "MIT",
+  "description": "GitHub's official MCP Server",
+  "homepage": null,
+  "topics": [
+    "github",
+    "mcp",
+    "mcp-server"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-21T08:39:12Z",
+  "updatedAt": "2026-11-22T13:26:47Z",
+  "createdAt": "2025-03-04T16:42:04Z",
+  "latestRelease": "v2.2.0",
+  "latestReleaseAt": "2026-11-16T23:30:46Z",
+  "defaultBranch": "main"
+}

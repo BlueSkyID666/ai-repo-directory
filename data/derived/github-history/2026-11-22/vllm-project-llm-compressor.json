@@ -1,0 +1,24 @@
+{
+  "id": "vllm-project-llm-compressor",
+  "fetchedAt": "2026-11-22T13:44:10.628Z",
+  "stars": 3984,
+  "forks": 745,
+  "watchers": 32,
+  "openIssues": 168,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "State-of-the-art LLM compression, built for production inference with vLLM",
+  "homepage": "https://docs.vllm.ai/projects/llm-compressor",
+  "topics": [
+    "compression",
+    "quantization"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-21T04:33:17Z",
+  "updatedAt": "2026-11-22T11:54:45Z",
+  "createdAt": "2024-06-20T20:13:34Z",
+  "latestRelease": "0.15.0",
+  "latestReleaseAt": "2026-10-29T17:18:28Z",
+  "defaultBranch": "main"
+}

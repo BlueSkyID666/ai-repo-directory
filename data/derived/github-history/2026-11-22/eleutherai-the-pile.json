@@ -1,0 +1,21 @@
+{
+  "id": "eleutherai-the-pile",
+  "fetchedAt": "2026-11-22T13:44:01.908Z",
+  "stars": 1680,
+  "forks": 149,
+  "watchers": 28,
+  "openIssues": 28,
+  "language": "Python",
+  "license": "MIT",
+  "description": null,
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2023-04-27T21:00:48Z",
+  "updatedAt": "2026-11-20T23:58:33Z",
+  "createdAt": "2020-08-26T22:54:52Z",
+  "latestRelease": null,
+  "latestReleaseAt": null,
+  "defaultBranch": "master"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ai-dynamo-dynamo",
+  "fetchedAt": "2026-11-22T13:44:07.681Z",
+  "stars": 8546,
+  "forks": 1887,
+  "watchers": 79,
+  "openIssues": 2132,
+  "language": "Rust",
+  "license": null,
+  "description": "A Datacenter Scale Distributed Inference Serving Framework",
+  "homepage": "https://docs.nvidia.com/dynamo/latest",
+  "topics": [
+    "diffusion",
+    "disaggregated-serving",
+    "kubernetes",
+    "llm-inference",
+    "omni",
+    "routing-engine",
+    "rust",
+    "sglang",
+    "tensorrt-llm",
+    "vllm"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-22T12:57:39Z",
+  "updatedAt": "2026-11-22T08:30:14Z",
+  "createdAt": "2025-03-03T18:40:07Z",
+  "latestRelease": "v1.6.2",
+  "latestReleaseAt": "2026-11-05T22:11:38Z",
+  "defaultBranch": "main"
+}

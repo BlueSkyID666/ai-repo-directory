@@ -1,0 +1,26 @@
+{
+  "id": "modelcontextprotocol-modelcontextprotocol",
+  "fetchedAt": "2026-11-22T13:44:16.163Z",
+  "stars": 9746,
+  "forks": 1921,
+  "watchers": 183,
+  "openIssues": 124,
+  "language": "TypeScript",
+  "license": null,
+  "description": "Specification and documentation for the Model Context Protocol",
+  "homepage": "https://modelcontextprotocol.io",
+  "topics": [
+    "docs",
+    "mcp",
+    "specification",
+    "standard"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-22T00:31:15Z",
+  "updatedAt": "2026-11-22T12:10:33Z",
+  "createdAt": "2024-09-24T20:26:52Z",
+  "latestRelease": "2026-07-28",
+  "latestReleaseAt": "2026-07-28T16:47:49Z",
+  "defaultBranch": "main"
+}

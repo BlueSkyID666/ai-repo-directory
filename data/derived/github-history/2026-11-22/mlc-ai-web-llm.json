@@ -1,0 +1,29 @@
+{
+  "id": "mlc-ai-web-llm",
+  "fetchedAt": "2026-11-22T13:44:13.916Z",
+  "stars": 19396,
+  "forks": 1415,
+  "watchers": 137,
+  "openIssues": 160,
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "description": "High-performance In-browser LLM Inference Engine ",
+  "homepage": "https://webllm.mlc.ai",
+  "topics": [
+    "chatgpt",
+    "deep-learning",
+    "language-model",
+    "llm",
+    "tvm",
+    "webgpu",
+    "webml"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-20T14:21:53Z",
+  "updatedAt": "2026-11-22T03:24:44Z",
+  "createdAt": "2023-04-13T18:11:59Z",
+  "latestRelease": "v0.2.89",
+  "latestReleaseAt": "2026-11-17T08:12:29Z",
+  "defaultBranch": "main"
+}

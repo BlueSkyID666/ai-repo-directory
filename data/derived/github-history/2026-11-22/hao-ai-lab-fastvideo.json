@@ -1,0 +1,28 @@
+{
+  "id": "hao-ai-lab-fastvideo",
+  "fetchedAt": "2026-11-22T13:44:25.691Z",
+  "stars": 4839,
+  "forks": 534,
+  "watchers": 38,
+  "openIssues": 136,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "A unified inference and post-training framework for accelerated video generation.",
+  "homepage": "https://hao-ai-lab.github.io/FastVideo",
+  "topics": [
+    "diffusers",
+    "diffusion-models",
+    "distillation",
+    "inference",
+    "post-training",
+    "video-generation"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-20T04:31:10Z",
+  "updatedAt": "2026-11-22T12:45:02Z",
+  "createdAt": "2024-10-24T02:11:32Z",
+  "latestRelease": "v0.2.0",
+  "latestReleaseAt": "2026-06-04T21:24:02Z",
+  "defaultBranch": "main"
+}

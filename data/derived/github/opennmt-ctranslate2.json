@@ -1,8 +1,8 @@
 {
   "id": "opennmt-ctranslate2",
-  "fetchedAt": "2026-11-15T13:05:55.841Z",
-  "stars": 4751,
-  "forks": 557,
+  "fetchedAt": "2026-11-22T13:44:12.171Z",
+  "stars": 4761,
+  "forks": 562,
   "watchers": 53,
   "openIssues": 273,
   "language": "C++",
@@ -33,10 +33,10 @@
   ],
   "archived": false,
   "disabled": false,
-  "pushedAt": "2026-11-10T19:48:05Z",
-  "updatedAt": "2026-11-15T08:23:33Z",
+  "pushedAt": "2026-11-22T10:06:15Z",
+  "updatedAt": "2026-11-22T11:00:27Z",
   "createdAt": "2019-09-23T08:10:42Z",
-  "latestRelease": "v4.9.0",
-  "latestReleaseAt": "2026-11-10T19:49:16Z",
+  "latestRelease": "v4.9.1",
+  "latestReleaseAt": "2026-11-22T10:06:53Z",
   "defaultBranch": "master"
 }

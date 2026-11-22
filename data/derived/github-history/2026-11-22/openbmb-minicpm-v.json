@@ -1,0 +1,26 @@
+{
+  "id": "openbmb-minicpm-v",
+  "fetchedAt": "2026-11-22T13:44:17.997Z",
+  "stars": 27179,
+  "forks": 2130,
+  "watchers": 162,
+  "openIssues": 66,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "See, hear, and interact on your local devices.",
+  "homepage": null,
+  "topics": [
+    "minicpm",
+    "minicpm-o",
+    "minicpm-v",
+    "multi-modal"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-09T07:37:30Z",
+  "updatedAt": "2026-11-22T12:41:57Z",
+  "createdAt": "2024-01-29T05:30:33Z",
+  "latestRelease": "20250527",
+  "latestReleaseAt": "2025-05-27T09:55:51Z",
+  "defaultBranch": "main"
+}

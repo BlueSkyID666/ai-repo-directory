@@ -1,0 +1,32 @@
+{
+  "id": "flashinfer-ai-flashinfer",
+  "fetchedAt": "2026-11-22T13:44:11.299Z",
+  "stars": 6988,
+  "forks": 1797,
+  "watchers": 56,
+  "openIssues": 1548,
+  "language": "Cuda",
+  "license": "Apache-2.0",
+  "description": "FlashInfer: Kernel Library for LLM Serving",
+  "homepage": "https://flashinfer.ai",
+  "topics": [
+    "attention",
+    "cuda",
+    "distributed-inference",
+    "gpu",
+    "jit",
+    "large-large-models",
+    "llm-inference",
+    "moe",
+    "nvidia",
+    "pytorch"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-21T21:54:52Z",
+  "updatedAt": "2026-11-22T12:54:16Z",
+  "createdAt": "2023-07-22T00:29:04Z",
+  "latestRelease": "v0.7.5.post1",
+  "latestReleaseAt": "2026-11-20T19:34:59Z",
+  "defaultBranch": "main"
+}

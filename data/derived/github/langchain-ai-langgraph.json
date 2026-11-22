@@ -1,9 +1,9 @@
 {
   "id": "langchain-ai-langgraph",
-  "fetchedAt": "2026-11-15T13:05:36.156Z",
-  "stars": 44987,
-  "forks": 7762,
-  "watchers": 189,
+  "fetchedAt": "2026-11-22T13:43:55.909Z",
+  "stars": 45261,
+  "forks": 7821,
+  "watchers": 191,
   "openIssues": 480,
   "language": "Python",
   "license": "MIT",
@@ -31,10 +31,10 @@
   ],
   "archived": false,
   "disabled": false,
-  "pushedAt": "2026-11-15T00:33:18Z",
-  "updatedAt": "2026-11-15T13:02:16Z",
+  "pushedAt": "2026-11-22T00:32:52Z",
+  "updatedAt": "2026-11-22T13:40:41Z",
   "createdAt": "2023-08-09T18:33:12Z",
-  "latestRelease": "1.2.22",
-  "latestReleaseAt": "2026-11-14T01:43:55Z",
+  "latestRelease": "1.2.24",
+  "latestReleaseAt": "2026-11-20T01:10:26Z",
   "defaultBranch": "main"
 }

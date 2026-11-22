@@ -1,0 +1,21 @@
+{
+  "id": "vllm-project-aibrix",
+  "fetchedAt": "2026-11-22T13:44:10.649Z",
+  "stars": 5198,
+  "forks": 771,
+  "watchers": 52,
+  "openIssues": 425,
+  "language": "Go",
+  "license": "Apache-2.0",
+  "description": "Cost-efficient and pluggable Infrastructure components for GenAI inference",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-22T07:14:54Z",
+  "updatedAt": "2026-11-21T00:55:50Z",
+  "createdAt": "2024-06-10T23:06:10Z",
+  "latestRelease": "v0.8.0",
+  "latestReleaseAt": "2026-10-13T00:06:30Z",
+  "defaultBranch": "main"
+}

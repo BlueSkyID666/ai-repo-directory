@@ -1,0 +1,31 @@
+{
+  "id": "prefecthq-fastmcp",
+  "fetchedAt": "2026-11-22T13:44:16.622Z",
+  "stars": 28711,
+  "forks": 2641,
+  "watchers": 120,
+  "openIssues": 245,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+  "homepage": "https://gofastmcp.com",
+  "topics": [
+    "agents",
+    "fastmcp",
+    "llms",
+    "mcp",
+    "mcp-clients",
+    "mcp-servers",
+    "mcp-tools",
+    "model-context-protocol",
+    "python"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-22T13:42:32Z",
+  "updatedAt": "2026-11-22T09:48:32Z",
+  "createdAt": "2024-11-30T01:47:40Z",
+  "latestRelease": "v4.2.4",
+  "latestReleaseAt": "2026-11-21T05:24:22Z",
+  "defaultBranch": "main"
+}
