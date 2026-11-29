@@ -1,0 +1,28 @@
+{
+  "id": "cursortouch-windows-mcp",
+  "fetchedAt": "2026-11-29T14:42:43.879Z",
+  "stars": 12290,
+  "forks": 1307,
+  "watchers": 49,
+  "openIssues": 24,
+  "language": "Python",
+  "license": "MIT",
+  "description": "MCP Server for Computer Use in Windows",
+  "homepage": null,
+  "topics": [
+    "ai",
+    "desktop",
+    "mcp",
+    "tools",
+    "windows",
+    "windows-automation"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-29T04:21:19Z",
+  "updatedAt": "2026-11-29T13:44:57Z",
+  "createdAt": "2025-05-13T02:27:53Z",
+  "latestRelease": "v0.9.0",
+  "latestReleaseAt": "2026-11-22T00:07:07Z",
+  "defaultBranch": "main"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "eleutherai-lm-evaluation-harness",
+  "fetchedAt": "2026-11-29T14:42:31.909Z",
+  "stars": 14557,
+  "forks": 3851,
+  "watchers": 54,
+  "openIssues": 1425,
+  "language": "Python",
+  "license": "MIT",
+  "description": "A framework for few-shot evaluation of language models.",
+  "homepage": "https://www.eleuther.ai",
+  "topics": [
+    "evaluation-framework",
+    "language-model",
+    "transformer"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-04T14:34:40Z",
+  "updatedAt": "2026-11-29T13:49:12Z",
+  "createdAt": "2020-08-28T00:09:15Z",
+  "latestRelease": "v0.4.13",
+  "latestReleaseAt": "2026-08-31T20:42:30Z",
+  "defaultBranch": "main"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "nvidia-megatron-lm",
+  "fetchedAt": "2026-11-29T14:42:52.470Z",
+  "stars": 18584,
+  "forks": 4804,
+  "watchers": 163,
+  "openIssues": 2208,
+  "language": "Python",
+  "license": null,
+  "description": "Ongoing research training transformer models at scale",
+  "homepage": "https://docs.nvidia.com/megatron-core/developer-guide/latest/get-started/quickstart.html",
+  "topics": [
+    "large-language-models",
+    "model-para",
+    "transformers"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-29T14:20:51Z",
+  "updatedAt": "2026-11-29T13:51:38Z",
+  "createdAt": "2019-03-21T16:15:52Z",
+  "latestRelease": "core_v0.20.1",
+  "latestReleaseAt": "2026-11-19T21:26:28Z",
+  "defaultBranch": "main"
+}

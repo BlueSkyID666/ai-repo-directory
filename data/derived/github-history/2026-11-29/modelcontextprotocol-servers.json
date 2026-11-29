@@ -1,0 +1,21 @@
+{
+  "id": "modelcontextprotocol-servers",
+  "fetchedAt": "2026-11-29T14:42:45.359Z",
+  "stars": 92345,
+  "forks": 12006,
+  "watchers": 629,
+  "openIssues": 31,
+  "language": "TypeScript",
+  "license": null,
+  "description": "Model Context Protocol Reference Servers",
+  "homepage": "https://modelcontextprotocol.io",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-27T10:34:05Z",
+  "updatedAt": "2026-11-29T14:42:09Z",
+  "createdAt": "2024-11-19T01:10:17Z",
+  "latestRelease": "v2.6.0",
+  "latestReleaseAt": "2026-11-27T09:51:35Z",
+  "defaultBranch": "main"
+}

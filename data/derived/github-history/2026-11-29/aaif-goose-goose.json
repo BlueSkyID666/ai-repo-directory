@@ -1,0 +1,26 @@
+{
+  "id": "aaif-goose-goose",
+  "fetchedAt": "2026-11-29T14:42:27.115Z",
+  "stars": 57128,
+  "forks": 6691,
+  "watchers": 284,
+  "openIssues": 560,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+  "homepage": "https://goose-docs.ai/",
+  "topics": [
+    "acp",
+    "ai",
+    "ai-agents",
+    "mcp"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-27T17:32:56Z",
+  "updatedAt": "2026-11-29T14:37:45Z",
+  "createdAt": "2024-08-23T19:03:36Z",
+  "latestRelease": "v1.61.1",
+  "latestReleaseAt": "2026-11-26T00:09:20Z",
+  "defaultBranch": "main"
+}

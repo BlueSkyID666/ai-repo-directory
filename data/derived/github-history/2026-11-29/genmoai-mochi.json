@@ -1,0 +1,21 @@
+{
+  "id": "genmoai-mochi",
+  "fetchedAt": "2026-11-29T14:42:54.957Z",
+  "stars": 3769,
+  "forks": 499,
+  "watchers": 44,
+  "openIssues": 63,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "The best OSS video generation models, created by Genmo",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-10-22T23:35:03Z",
+  "updatedAt": "2026-11-27T12:13:50Z",
+  "createdAt": "2024-09-11T02:55:33Z",
+  "latestRelease": null,
+  "latestReleaseAt": null,
+  "defaultBranch": "main"
+}

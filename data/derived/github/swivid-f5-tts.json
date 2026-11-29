@@ -1,9 +1,9 @@
 {
   "id": "swivid-f5-tts",
-  "fetchedAt": "2026-11-22T13:43:58.479Z",
-  "stars": 15634,
-  "forks": 2290,
-  "watchers": 131,
+  "fetchedAt": "2026-11-29T14:42:26.520Z",
+  "stars": 15682,
+  "forks": 2299,
+  "watchers": 132,
   "openIssues": 71,
   "language": "Python",
   "license": "MIT",
@@ -12,10 +12,10 @@
   "topics": [],
   "archived": false,
   "disabled": false,
-  "pushedAt": "2026-11-03T15:05:10Z",
-  "updatedAt": "2026-11-22T11:16:55Z",
+  "pushedAt": "2026-11-26T18:06:49Z",
+  "updatedAt": "2026-11-29T09:11:42Z",
   "createdAt": "2024-10-08T13:36:55Z",
-  "latestRelease": "1.1.22",
-  "latestReleaseAt": "2026-07-23T09:20:37Z",
+  "latestRelease": "1.2.0",
+  "latestReleaseAt": "2026-11-26T18:06:50Z",
   "defaultBranch": "main"
 }

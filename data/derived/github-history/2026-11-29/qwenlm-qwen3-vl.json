@@ -1,0 +1,21 @@
+{
+  "id": "qwenlm-qwen3-vl",
+  "fetchedAt": "2026-11-29T14:42:47.476Z",
+  "stars": 20275,
+  "forks": 1910,
+  "watchers": 100,
+  "openIssues": 444,
+  "language": "Jupyter Notebook",
+  "license": "Apache-2.0",
+  "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-01-30T04:47:30Z",
+  "updatedAt": "2026-11-29T13:50:58Z",
+  "createdAt": "2024-08-29T08:30:38Z",
+  "latestRelease": null,
+  "latestReleaseAt": null,
+  "defaultBranch": "main"
+}

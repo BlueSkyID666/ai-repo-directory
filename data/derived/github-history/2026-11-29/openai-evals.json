@@ -1,0 +1,21 @@
+{
+  "id": "openai-evals",
+  "fetchedAt": "2026-11-29T14:42:32.651Z",
+  "stars": 19821,
+  "forks": 3134,
+  "watchers": 274,
+  "openIssues": 357,
+  "language": "Python",
+  "license": null,
+  "description": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-04-14T15:29:57Z",
+  "updatedAt": "2026-11-29T03:46:21Z",
+  "createdAt": "2023-01-23T20:51:04Z",
+  "latestRelease": null,
+  "latestReleaseAt": null,
+  "defaultBranch": "main"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "braintrustdata-autoevals",
+  "fetchedAt": "2026-11-29T14:42:31.707Z",
+  "stars": 1089,
+  "forks": 106,
+  "watchers": 4,
+  "openIssues": 59,
+  "language": "Python",
+  "license": "MIT",
+  "description": "AutoEvals is a tool for quickly and easily evaluating AI model outputs using best practices.",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-27T20:52:07Z",
+  "updatedAt": "2026-11-28T20:10:46Z",
+  "createdAt": "2023-07-11T06:25:52Z",
+  "latestRelease": "js-0.6.0",
+  "latestReleaseAt": "2026-11-27T20:52:07Z",
+  "defaultBranch": "main"
+}

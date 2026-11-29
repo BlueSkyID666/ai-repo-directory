@@ -1,0 +1,30 @@
+{
+  "id": "huggingface-huggingface-hub",
+  "fetchedAt": "2026-11-29T14:42:37.362Z",
+  "stars": 4089,
+  "forks": 1368,
+  "watchers": 79,
+  "openIssues": 168,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "The official CLI and Python client for the Hugging Face Hub.",
+  "homepage": "https://huggingface.co/docs/huggingface_hub",
+  "topics": [
+    "deep-learning",
+    "hacktoberfest",
+    "machine-learning",
+    "model-hub",
+    "models",
+    "natural-language-processing",
+    "pretrained-models",
+    "pytorch"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-29T04:03:30Z",
+  "updatedAt": "2026-11-29T10:20:43Z",
+  "createdAt": "2020-12-22T10:20:28Z",
+  "latestRelease": "v2.5.0",
+  "latestReleaseAt": "2026-11-26T15:38:07Z",
+  "defaultBranch": "main"
+}

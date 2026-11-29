@@ -1,0 +1,24 @@
+{
+  "id": "modelcontextprotocol-registry",
+  "fetchedAt": "2026-11-29T14:42:45.052Z",
+  "stars": 7510,
+  "forks": 1064,
+  "watchers": 81,
+  "openIssues": 132,
+  "language": "Go",
+  "license": null,
+  "description": "A community driven registry service for Model Context Protocol (MCP) servers.",
+  "homepage": "https://github.com/modelcontextprotocol/registry/tree/main/docs",
+  "topics": [
+    "mcp",
+    "mcp-servers"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-28T10:55:14Z",
+  "updatedAt": "2026-11-29T05:24:48Z",
+  "createdAt": "2025-02-05T17:58:01Z",
+  "latestRelease": "v1.8.21",
+  "latestReleaseAt": "2026-11-27T21:30:24Z",
+  "defaultBranch": "main"
+}

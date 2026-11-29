@@ -1,0 +1,25 @@
+{
+  "id": "sillytavern-sillytavern",
+  "fetchedAt": "2026-11-29T14:42:43.530Z",
+  "stars": 36211,
+  "forks": 6777,
+  "watchers": 164,
+  "openIssues": 562,
+  "language": "JavaScript",
+  "license": "AGPL-3.0",
+  "description": "LLM Frontend for Power Users.",
+  "homepage": "https://sillytavern.app",
+  "topics": [
+    "ai",
+    "chat",
+    "llm"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-22T10:00:24Z",
+  "updatedAt": "2026-11-29T13:42:18Z",
+  "createdAt": "2023-02-09T10:19:24Z",
+  "latestRelease": "1.19.1",
+  "latestReleaseAt": "2026-11-19T22:25:06Z",
+  "defaultBranch": "release"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "huggingface-datatrove",
+  "fetchedAt": "2026-11-29T14:42:30.448Z",
+  "stars": 3441,
+  "forks": 328,
+  "watchers": 49,
+  "openIssues": 121,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "Freeing data processing from scripting madness by providing a set of platform-agnostic customizable pipeline processing blocks.",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-24T00:08:08Z",
+  "updatedAt": "2026-11-29T08:18:40Z",
+  "createdAt": "2023-06-14T12:05:28Z",
+  "latestRelease": "v0.10.1",
+  "latestReleaseAt": "2026-09-30T08:30:49Z",
+  "defaultBranch": "main"
+}

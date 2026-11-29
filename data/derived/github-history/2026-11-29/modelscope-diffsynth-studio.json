@@ -1,0 +1,21 @@
+{
+  "id": "modelscope-diffsynth-studio",
+  "fetchedAt": "2026-11-29T14:42:55.730Z",
+  "stars": 13448,
+  "forks": 1347,
+  "watchers": 82,
+  "openIssues": 577,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "Enjoy the magic of Diffusion models!",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-27T12:35:27Z",
+  "updatedAt": "2026-11-29T13:43:33Z",
+  "createdAt": "2023-12-07T16:52:15Z",
+  "latestRelease": "v1.1.9",
+  "latestReleaseAt": "2025-11-18T02:32:52Z",
+  "defaultBranch": "main"
+}

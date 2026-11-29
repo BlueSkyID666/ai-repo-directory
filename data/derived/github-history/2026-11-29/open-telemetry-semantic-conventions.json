@@ -1,0 +1,21 @@
+{
+  "id": "open-telemetry-semantic-conventions",
+  "fetchedAt": "2026-11-29T14:42:38.433Z",
+  "stars": 697,
+  "forks": 413,
+  "watchers": 50,
+  "openIssues": 816,
+  "language": "Jinja",
+  "license": "Apache-2.0",
+  "description": "Defines standards for generating consistent, accessible telemetry across a variety of domains",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-27T15:22:52Z",
+  "updatedAt": "2026-11-29T06:11:03Z",
+  "createdAt": "2023-05-09T17:15:53Z",
+  "latestRelease": "v1.45.0",
+  "latestReleaseAt": "2026-11-02T16:11:42Z",
+  "defaultBranch": "main"
+}

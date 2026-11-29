@@ -1,0 +1,27 @@
+{
+  "id": "agno-agi-agno",
+  "fetchedAt": "2026-11-29T14:42:22.467Z",
+  "stars": 43334,
+  "forks": 6358,
+  "watchers": 236,
+  "openIssues": 1976,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "The self-managing agent platform",
+  "homepage": "https://docs.agno.com",
+  "topics": [
+    "agents",
+    "ai",
+    "ai-agents",
+    "developer-tools",
+    "python"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-29T11:45:38Z",
+  "updatedAt": "2026-11-29T14:06:09Z",
+  "createdAt": "2022-05-04T15:23:02Z",
+  "latestRelease": "v3.2.1",
+  "latestReleaseAt": "2026-11-17T17:05:45Z",
+  "defaultBranch": "main"
+}

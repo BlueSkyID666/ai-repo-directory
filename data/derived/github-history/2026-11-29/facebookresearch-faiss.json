@@ -1,0 +1,21 @@
+{
+  "id": "facebookresearch-faiss",
+  "fetchedAt": "2026-11-29T14:42:53.396Z",
+  "stars": 41964,
+  "forks": 4678,
+  "watchers": 495,
+  "openIssues": 410,
+  "language": "C++",
+  "license": "MIT",
+  "description": "A library for efficient similarity search and clustering of dense vectors.",
+  "homepage": "https://faiss.ai",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-27T17:40:11Z",
+  "updatedAt": "2026-11-29T10:24:12Z",
+  "createdAt": "2017-02-07T16:07:05Z",
+  "latestRelease": "v1.16.0",
+  "latestReleaseAt": "2026-11-10T16:03:21Z",
+  "defaultBranch": "main"
+}

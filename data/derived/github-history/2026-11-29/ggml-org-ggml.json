@@ -1,0 +1,23 @@
+{
+  "id": "ggml-org-ggml",
+  "fetchedAt": "2026-11-29T14:42:37.005Z",
+  "stars": 16250,
+  "forks": 2105,
+  "watchers": 152,
+  "openIssues": 391,
+  "language": "C++",
+  "license": "MIT",
+  "description": "Tensor library for machine learning",
+  "homepage": "https://github.com/ggml-org",
+  "topics": [
+    "machine-learning"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-26T07:26:39Z",
+  "updatedAt": "2026-11-29T08:56:31Z",
+  "createdAt": "2022-09-18T17:07:19Z",
+  "latestRelease": "v1.1.1",
+  "latestReleaseAt": "2026-11-26T07:26:40Z",
+  "defaultBranch": "master"
+}

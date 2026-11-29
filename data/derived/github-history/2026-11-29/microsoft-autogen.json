@@ -1,0 +1,32 @@
+{
+  "id": "microsoft-autogen",
+  "fetchedAt": "2026-11-29T14:42:23.814Z",
+  "stars": 61967,
+  "forks": 9429,
+  "watchers": 532,
+  "openIssues": 1179,
+  "language": "Python",
+  "license": "CC-BY-4.0",
+  "description": "A programming framework for agentic AI",
+  "homepage": "https://microsoft.github.io/autogen/",
+  "topics": [
+    "agentic",
+    "agentic-agi",
+    "agents",
+    "ai",
+    "autogen",
+    "autogen-ecosystem",
+    "chatgpt",
+    "framework",
+    "llm-agent",
+    "llm-framework"
+  ],
+  "archived": true,
+  "disabled": false,
+  "pushedAt": "2026-11-12T10:19:36Z",
+  "updatedAt": "2026-11-29T14:12:20Z",
+  "createdAt": "2023-08-18T11:43:45Z",
+  "latestRelease": "python-v0.7.5",
+  "latestReleaseAt": "2025-09-30T06:18:26Z",
+  "defaultBranch": "main"
+}

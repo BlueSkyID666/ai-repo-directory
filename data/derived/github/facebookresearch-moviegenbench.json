@@ -1,7 +1,7 @@
 {
   "id": "facebookresearch-moviegenbench",
-  "fetchedAt": "2026-11-22T13:44:03.659Z",
-  "stars": 443,
+  "fetchedAt": "2026-11-29T14:42:32.213Z",
+  "stars": 444,
   "forks": 25,
   "watchers": 32,
   "openIssues": 1,
@@ -13,7 +13,7 @@
   "archived": false,
   "disabled": false,
   "pushedAt": "2025-03-08T07:58:21Z",
-  "updatedAt": "2026-10-04T13:50:01Z",
+  "updatedAt": "2026-11-24T22:27:45Z",
   "createdAt": "2024-10-11T19:17:47Z",
   "latestRelease": null,
   "latestReleaseAt": null,

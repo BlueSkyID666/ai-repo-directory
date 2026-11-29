@@ -1,0 +1,21 @@
+{
+  "id": "huggingface-smolagents",
+  "fetchedAt": "2026-11-29T14:42:23.189Z",
+  "stars": 30585,
+  "forks": 3265,
+  "watchers": 135,
+  "openIssues": 602,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "🤗 smolagents: a barebones library for agents that think in code.",
+  "homepage": "https://huggingface.co/docs/smolagents",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-26T08:05:29Z",
+  "updatedAt": "2026-11-29T12:59:46Z",
+  "createdAt": "2024-12-05T11:28:04Z",
+  "latestRelease": "v1.26.0",
+  "latestReleaseAt": "2026-05-29T05:09:47Z",
+  "defaultBranch": "main"
+}

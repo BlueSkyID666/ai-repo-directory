@@ -1,0 +1,25 @@
+{
+  "id": "vibrantlabsai-ragas",
+  "fetchedAt": "2026-11-29T14:42:33.560Z",
+  "stars": 16469,
+  "forks": 1871,
+  "watchers": 61,
+  "openIssues": 611,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "Supercharge Your LLM Application Evaluations 🚀",
+  "homepage": "https://docs.ragas.io",
+  "topics": [
+    "evaluation",
+    "llm",
+    "llmops"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-14T03:06:20Z",
+  "updatedAt": "2026-11-29T14:11:41Z",
+  "createdAt": "2023-05-08T17:48:04Z",
+  "latestRelease": "v0.4.4",
+  "latestReleaseAt": "2026-11-14T03:06:20Z",
+  "defaultBranch": "main"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "modelcontextprotocol-python-sdk",
+  "fetchedAt": "2026-11-29T14:42:45.050Z",
+  "stars": 25006,
+  "forks": 4185,
+  "watchers": 180,
+  "openIssues": 439,
+  "language": "Python",
+  "license": "MIT",
+  "description": "The official Python SDK for Model Context Protocol servers and clients",
+  "homepage": "https://py.sdk.modelcontextprotocol.io/",
+  "topics": [
+    "mcp",
+    "mcp-client",
+    "mcp-server",
+    "python"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-17T09:38:48Z",
+  "updatedAt": "2026-11-29T14:30:58Z",
+  "createdAt": "2024-09-24T21:01:35Z",
+  "latestRelease": "v2.3.0",
+  "latestReleaseAt": "2026-10-02T22:02:27Z",
+  "defaultBranch": "main"
+}

@@ -1,7 +1,7 @@
 {
   "id": "facebookresearch-chameleon",
-  "fetchedAt": "2026-11-22T13:44:17.263Z",
-  "stars": 2103,
+  "fetchedAt": "2026-11-29T14:42:46.176Z",
+  "stars": 2102,
   "forks": 118,
   "watchers": 3,
   "openIssues": 6,
@@ -13,7 +13,7 @@
   "archived": true,
   "disabled": false,
   "pushedAt": "2024-07-29T22:36:44Z",
-  "updatedAt": "2026-11-21T13:41:21Z",
+  "updatedAt": "2026-11-25T20:45:23Z",
   "createdAt": "2024-06-18T00:36:05Z",
   "latestRelease": null,
   "latestReleaseAt": null,

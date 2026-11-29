@@ -1,0 +1,21 @@
+{
+  "id": "openai-swarm",
+  "fetchedAt": "2026-11-29T14:42:24.266Z",
+  "stars": 22187,
+  "forks": 2358,
+  "watchers": 297,
+  "openIssues": 40,
+  "language": "Python",
+  "license": "MIT",
+  "description": "Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-04-15T17:10:28Z",
+  "updatedAt": "2026-11-29T09:46:15Z",
+  "createdAt": "2024-02-22T20:53:54Z",
+  "latestRelease": null,
+  "latestReleaseAt": null,
+  "defaultBranch": "main"
+}
