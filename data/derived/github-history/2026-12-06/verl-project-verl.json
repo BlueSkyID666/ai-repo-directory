@@ -1,0 +1,21 @@
+{
+  "id": "verl-project-verl",
+  "fetchedAt": "2026-12-06T14:50:25.241Z",
+  "stars": 24469,
+  "forks": 5030,
+  "watchers": 87,
+  "openIssues": 1619,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "verl/HybridFlow: A Flexible and Efficient RL Post-Training Framework ",
+  "homepage": "https://verl-project.github.io",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-04T13:47:27Z",
+  "updatedAt": "2026-12-06T10:13:30Z",
+  "createdAt": "2024-10-31T06:11:15Z",
+  "latestRelease": "v0.10.0",
+  "latestReleaseAt": "2026-12-03T05:41:04Z",
+  "defaultBranch": "main"
+}

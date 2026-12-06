@@ -3,7 +3,7 @@
     "id": "huggingface-transformers",
     "score": 96.5,
     "breakdown": {
-      "adoption": 98.4323549968835,
+      "adoption": 98.44465179164601,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -11,13 +11,13 @@
       "ecosystem": 85,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "langchain-ai-langchain",
     "score": 95.6,
     "breakdown": {
-      "adoption": 97.64740278385916,
+      "adoption": 97.66075298119775,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -25,13 +25,13 @@
       "ecosystem": 73,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ollama-ollama",
     "score": 95.2,
     "breakdown": {
-      "adoption": 99.12942839893714,
+      "adoption": 99.15894523765712,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -39,13 +39,13 @@
       "ecosystem": 75,
       "usefulness": 88
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "modelcontextprotocol-servers",
     "score": 95.1,
     "breakdown": {
-      "adoption": 94.48127132844407,
+      "adoption": 94.49881304034187,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -53,13 +53,13 @@
       "ecosystem": 73,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "openhands-openhands",
     "score": 95.1,
     "breakdown": {
-      "adoption": 94.63457849271944,
+      "adoption": 94.66578550615887,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -67,13 +67,13 @@
       "ecosystem": 79,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "huggingface-diffusers",
     "score": 94.7,
     "breakdown": {
-      "adoption": 88.15897295518243,
+      "adoption": 88.16901917976718,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -81,13 +81,13 @@
       "ecosystem": 85,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "open-webui-open-webui",
     "score": 94.7,
     "breakdown": {
-      "adoption": 98.05340702368599,
+      "adoption": 98.07623759198887,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -95,13 +95,13 @@
       "ecosystem": 73,
       "usefulness": 88
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "huggingface-datasets",
     "score": 94.4,
     "breakdown": {
-      "adoption": 85.19500116793283,
+      "adoption": 85.20204029398286,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -109,13 +109,13 @@
       "ecosystem": 81,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "run-llama-llama-index",
     "score": 94.4,
     "breakdown": {
-      "adoption": 90.87212252848579,
+      "adoption": 90.88401966662957,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -123,13 +123,13 @@
       "ecosystem": 79,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "milvus-io-milvus",
     "score": 94.3,
     "breakdown": {
-      "adoption": 90.04742091998781,
+      "adoption": 90.05619285948768,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -137,13 +137,13 @@
       "ecosystem": 79,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ray-project-ray",
     "score": 94.2,
     "breakdown": {
-      "adoption": 89.71133140971966,
+      "adoption": 89.72071395483394,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -151,13 +151,13 @@
       "ecosystem": 79,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "stanfordnlp-dspy",
     "score": 94.1,
     "breakdown": {
-      "adoption": 88.91555672469016,
+      "adoption": 88.93045893871155,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -165,13 +165,13 @@
       "ecosystem": 79,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "deepset-ai-haystack",
     "score": 93.7,
     "breakdown": {
-      "adoption": 86.50150678341286,
+      "adoption": 86.51254329137498,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -179,13 +179,13 @@
       "ecosystem": 79,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "deepspeedai-deepspeed",
     "score": 93.5,
     "breakdown": {
-      "adoption": 89.55889268664596,
+      "adoption": 89.56084475193818,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -193,13 +193,13 @@
       "ecosystem": 81,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "mlflow-mlflow",
     "score": 93.5,
     "breakdown": {
-      "adoption": 86.93933862350823,
+      "adoption": 86.95884254567353,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -207,13 +207,13 @@
       "ecosystem": 77,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "unslothai-unsloth",
     "score": 93.5,
     "breakdown": {
-      "adoption": 93.58564328582415,
+      "adoption": 93.66664470787853,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -221,13 +221,13 @@
       "ecosystem": 81,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "vllm-project-vllm",
     "score": 93.5,
     "breakdown": {
-      "adoption": 94.85621508632236,
+      "adoption": 94.88949553223847,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -235,13 +235,13 @@
       "ecosystem": 73,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "mudler-localai",
     "score": 93.4,
     "breakdown": {
-      "adoption": 90.56315889423092,
+      "adoption": 90.57820240814965,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -249,13 +249,13 @@
       "ecosystem": 79,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "microsoft-graphrag",
     "score": 93,
     "breakdown": {
-      "adoption": 88.48435298959045,
+      "adoption": 88.49921357358677,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -263,13 +263,13 @@
       "ecosystem": 71,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "huggingface-trl",
     "score": 92.8,
     "breakdown": {
-      "adoption": 84.47001667111277,
+      "adoption": 84.48606890041115,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -277,13 +277,13 @@
       "ecosystem": 75,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "modelcontextprotocol-python-sdk",
     "score": 92.8,
     "breakdown": {
-      "adoption": 85.97092391158706,
+      "adoption": 85.98913369926082,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -291,13 +291,13 @@
       "ecosystem": 73,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "nvidia-nemo-speech",
     "score": 92.5,
     "breakdown": {
-      "adoption": 84.11202121818442,
+      "adoption": 84.11998653622082,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -305,13 +305,13 @@
       "ecosystem": 81,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "hiyouga-llamafactory",
     "score": 92.1,
     "breakdown": {
-      "adoption": 93.23923399001356,
+      "adoption": 93.24802025480233,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -319,13 +319,13 @@
       "ecosystem": 76,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "mintplex-labs-anything-llm",
     "score": 92.1,
     "breakdown": {
-      "adoption": 92.55946954714763,
+      "adoption": 92.57886432495775,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -333,13 +333,13 @@
       "ecosystem": 79,
       "usefulness": 88
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "modelcontextprotocol-typescript-sdk",
     "score": 92.1,
     "breakdown": {
-      "adoption": 82.11798267357106,
+      "adoption": 82.13584199178254,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -347,13 +347,13 @@
       "ecosystem": 73,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "huggingface-peft",
     "score": 92,
     "breakdown": {
-      "adoption": 85.11617355817164,
+      "adoption": 85.12240816098543,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -361,13 +361,13 @@
       "ecosystem": 67,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "langchain-ai-langgraph",
     "score": 91.9,
     "breakdown": {
-      "adoption": 89.88004247309253,
+      "adoption": 89.92889317608353,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -375,13 +375,13 @@
       "ecosystem": 79,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "upstash-context7",
     "score": 91.9,
     "breakdown": {
-      "adoption": 92.25623827780527,
+      "adoption": 92.29078972332611,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -389,13 +389,13 @@
       "ecosystem": 79,
       "usefulness": 87
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "chroma-core-chroma",
     "score": 91.8,
     "breakdown": {
-      "adoption": 87.11411832088321,
+      "adoption": 87.12132731437697,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -403,13 +403,13 @@
       "ecosystem": 77,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "microsoft-playwright-mcp",
     "score": 91.7,
     "breakdown": {
-      "adoption": 89.07698880943455,
+      "adoption": 89.12821140300669,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -417,13 +417,13 @@
       "ecosystem": 73,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "triton-inference-server-server",
-    "score": 91.6,
+    "score": 91.7,
     "breakdown": {
-      "adoption": 80.71846435271615,
+      "adoption": 80.72953982648973,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -431,13 +431,13 @@
       "ecosystem": 71,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "berriai-litellm",
     "score": 91.5,
     "breakdown": {
-      "adoption": 92.10439469905296,
+      "adoption": 92.15348776992626,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -445,13 +445,13 @@
       "ecosystem": 73,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "onyx-dot-app-onyx",
     "score": 91.5,
     "breakdown": {
-      "adoption": 87.89450749048444,
+      "adoption": 87.91270852537423,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -459,13 +459,13 @@
       "ecosystem": 79,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "prefecthq-fastmcp",
     "score": 91.3,
     "breakdown": {
-      "adoption": 86.89292275375186,
+      "adoption": 86.90737866282966,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -473,13 +473,13 @@
       "ecosystem": 73,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "qdrant-qdrant",
     "score": 91.3,
     "breakdown": {
-      "adoption": 88.30114481981528,
+      "adoption": 88.32750539824173,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -487,13 +487,13 @@
       "ecosystem": 77,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "comfy-org-comfyui",
     "score": 91,
     "breakdown": {
-      "adoption": 97.60557170531821,
+      "adoption": 97.65030921454091,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -501,13 +501,13 @@
       "ecosystem": 79,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "openbmb-minicpm-v",
     "score": 91,
     "breakdown": {
-      "adoption": 86.52140693432796,
+      "adoption": 86.52403974742575,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -515,13 +515,13 @@
       "ecosystem": 77,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "vercel-ai",
     "score": 91,
     "breakdown": {
-      "adoption": 86.77288210286886,
+      "adoption": 86.80000447755559,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -529,13 +529,13 @@
       "ecosystem": 71,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "github-github-mcp-server",
     "score": 90.9,
     "breakdown": {
-      "adoption": 88.13079822234685,
+      "adoption": 88.164556103646,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -543,13 +543,13 @@
       "ecosystem": 77,
       "usefulness": 87
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "langfuse-langfuse",
     "score": 90.9,
     "breakdown": {
-      "adoption": 88.69212363920579,
+      "adoption": 88.74355778801156,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -557,13 +557,13 @@
       "ecosystem": 73,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "modelcontextprotocol-modelcontextprotocol",
     "score": 90.8,
     "breakdown": {
-      "adoption": 79.86440149523298,
+      "adoption": 79.902866047506,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -571,13 +571,13 @@
       "ecosystem": 73,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "swe-agent-swe-agent",
     "score": 90.8,
     "breakdown": {
-      "adoption": 84.79907659970463,
+      "adoption": 84.8115384250803,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -585,13 +585,13 @@
       "ecosystem": 68,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "huggingface-huggingface-hub",
     "score": 90.7,
     "breakdown": {
-      "adoption": 74.17584962011013,
+      "adoption": 74.20921215170524,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -599,13 +599,13 @@
       "ecosystem": 79,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "zylon-ai-private-gpt",
     "score": 90.6,
     "breakdown": {
-      "adoption": 91.41447518773259,
+      "adoption": 91.41368444546157,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -613,13 +613,13 @@
       "ecosystem": 77,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "weaviate-weaviate",
     "score": 90.5,
     "breakdown": {
-      "adoption": 83.44599534641867,
+      "adoption": 83.45098326809071,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -627,13 +627,13 @@
       "ecosystem": 77,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "arize-ai-phoenix",
     "score": 90.3,
     "breakdown": {
-      "adoption": 81.44217471941516,
+      "adoption": 81.48536323416339,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -641,13 +641,13 @@
       "ecosystem": 79,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "composiohq-composio",
     "score": 90.3,
     "breakdown": {
-      "adoption": 87.44605625722092,
+      "adoption": 87.46824413636648,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -655,7 +655,7 @@
       "ecosystem": 79,
       "usefulness": 82
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "microsoft-onnxruntime",
@@ -669,13 +669,13 @@
       "ecosystem": 73,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ggml-org-llama.cpp",
-    "score": 90.1,
+    "score": 90.2,
     "breakdown": {
-      "adoption": 97.03147434551352,
+      "adoption": 97.09166861940828,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -683,13 +683,13 @@
       "ecosystem": 73,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ggml-org-whisper-cpp",
     "score": 90.1,
     "breakdown": {
-      "adoption": 91.18244575526262,
+      "adoption": 91.21700136296553,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -697,13 +697,13 @@
       "ecosystem": 81,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "danny-avila-librechat",
     "score": 90,
     "breakdown": {
-      "adoption": 90.16930280123016,
+      "adoption": 90.2028563319579,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -711,13 +711,13 @@
       "ecosystem": 73,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "janhq-jan",
     "score": 89.9,
     "breakdown": {
-      "adoption": 89.9806187261925,
+      "adoption": 90.0098326681178,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -725,13 +725,13 @@
       "ecosystem": 65,
       "usefulness": 88
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "meilisearch-meilisearch",
     "score": 89.9,
     "breakdown": {
-      "adoption": 91.6771527374118,
+      "adoption": 91.68669306623357,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -739,13 +739,13 @@
       "ecosystem": 64,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "promptfoo-promptfoo",
     "score": 89.9,
     "breakdown": {
-      "adoption": 86.66231205317547,
+      "adoption": 86.72085066329319,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -753,13 +753,13 @@
       "ecosystem": 71,
       "usefulness": 87
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "invoke-ai-invokeai",
     "score": 89.6,
     "breakdown": {
-      "adoption": 86.97851142482021,
+      "adoption": 86.99077438549013,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -767,13 +767,13 @@
       "ecosystem": 73,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "facebookresearch-faiss",
     "score": 89.5,
     "breakdown": {
-      "adoption": 89.34330841173686,
+      "adoption": 89.35695474765879,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -781,27 +781,13 @@
       "ecosystem": 79,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
-  },
-  {
-    "id": "openai-whisper",
-    "score": 89.5,
-    "breakdown": {
-      "adoption": 95.83789646446955,
-      "maintenance": 100,
-      "activity": 70,
-      "documentation": 100,
-      "maturity": 100,
-      "ecosystem": 73,
-      "usefulness": 88
-    },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "argilla-io-argilla",
     "score": 89.3,
     "breakdown": {
-      "adoption": 75.76380945283191,
+      "adoption": 75.7725410808696,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -809,13 +795,13 @@
       "ecosystem": 79,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "mlfoundations-open-clip",
     "score": 89.3,
     "breakdown": {
-      "adoption": 82.32821809246383,
+      "adoption": 82.33413925518373,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -823,13 +809,13 @@
       "ecosystem": 77,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "cline-cline",
     "score": 89.2,
     "breakdown": {
-      "adoption": 92.85835863855242,
+      "adoption": 92.86875790756976,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -837,13 +823,13 @@
       "ecosystem": 77,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "argilla-io-distilabel",
     "score": 89.1,
     "breakdown": {
-      "adoption": 73.1124472116662,
+      "adoption": 73.1236886591987,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -851,13 +837,13 @@
       "ecosystem": 81,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "skypilot-org-skypilot",
     "score": 89.1,
     "breakdown": {
-      "adoption": 80.56378764239926,
+      "adoption": 80.58168604333306,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -865,13 +851,13 @@
       "ecosystem": 79,
       "usefulness": 82
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "vespa-engine-vespa",
     "score": 89.1,
     "breakdown": {
-      "adoption": 77.86450977725012,
+      "adoption": 77.86993243341387,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -879,13 +865,13 @@
       "ecosystem": 64,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "nvidia-tensorrt-llm",
     "score": 88.9,
     "breakdown": {
-      "adoption": 82.70833911055462,
+      "adoption": 82.73236649502172,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -893,13 +879,13 @@
       "ecosystem": 73,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "confident-ai-deepeval",
     "score": 88.8,
     "breakdown": {
-      "adoption": 84.42756660185155,
+      "adoption": 84.48901297412903,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -907,13 +893,13 @@
       "ecosystem": 71,
       "usefulness": 82
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "huggingface-accelerate",
     "score": 88.8,
     "breakdown": {
-      "adoption": 79.97454410147812,
+      "adoption": 79.97781324252557,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -921,13 +907,13 @@
       "ecosystem": 58,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "kserve-kserve",
     "score": 88.8,
     "breakdown": {
-      "adoption": 76.96628192976065,
+      "adoption": 76.9890741252481,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -935,13 +921,13 @@
       "ecosystem": 73,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "openai-openai-agents-python",
     "score": 88.8,
     "breakdown": {
-      "adoption": 87.35569880004769,
+      "adoption": 87.38532846449557,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -949,13 +935,13 @@
       "ecosystem": 67,
       "usefulness": 82
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "dao-ailab-flash-attention",
     "score": 88.7,
     "breakdown": {
-      "adoption": 86.06172496258392,
+      "adoption": 86.06917074523028,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -963,13 +949,13 @@
       "ecosystem": 77,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "huggingface-tokenizers",
     "score": 88.7,
     "breakdown": {
-      "adoption": 80.81977025662611,
+      "adoption": 80.86328001581799,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -977,13 +963,13 @@
       "ecosystem": 56,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "nvidia-megatron-lm",
     "score": 88.5,
     "breakdown": {
-      "adoption": 84.03743848147617,
+      "adoption": 84.0545913672937,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -991,13 +977,13 @@
       "ecosystem": 79,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "lancedb-lancedb",
     "score": 88.3,
     "breakdown": {
-      "adoption": 81.18880433645117,
+      "adoption": 81.21426506569225,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1005,13 +991,13 @@
       "ecosystem": 72,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "open-telemetry-opentelemetry-collector",
     "score": 88.2,
     "breakdown": {
-      "adoption": 78.39810129589772,
+      "adoption": 78.41058501206913,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1019,13 +1005,13 @@
       "ecosystem": 56,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "huggingface-smolagents",
     "score": 88.1,
     "breakdown": {
-      "adoption": 87.28284026288607,
+      "adoption": 87.30452878235855,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1033,13 +1019,13 @@
       "ecosystem": 56,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "infiniflow-ragflow",
     "score": 88.1,
     "breakdown": {
-      "adoption": 94.6585813029633,
+      "adoption": 94.68133313042294,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1047,13 +1033,13 @@
       "ecosystem": 71,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "axolotl-ai-cloud-axolotl",
     "score": 87.9,
     "breakdown": {
-      "adoption": 81.58622833290491,
+      "adoption": 81.59745305208459,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1061,13 +1047,13 @@
       "ecosystem": 67,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "openinterpreter-openinterpreter",
     "score": 87.8,
     "breakdown": {
-      "adoption": 92.58264194853079,
+      "adoption": 92.58575683971665,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1075,13 +1061,13 @@
       "ecosystem": 62,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "bitsandbytes-foundation-bitsandbytes",
     "score": 87.6,
     "breakdown": {
-      "adoption": 78.98786745575813,
+      "adoption": 78.99091050952293,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1089,13 +1075,13 @@
       "ecosystem": 58,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "microsoft-semantic-kernel",
     "score": 87.6,
     "breakdown": {
-      "adoption": 86.89450543213187,
+      "adoption": 86.90060644942412,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1103,13 +1089,13 @@
       "ecosystem": 58,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "verl-project-verl",
     "score": 87.6,
     "breakdown": {
-      "adoption": 85.8103134045705,
+      "adoption": 85.82950954027685,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1117,13 +1103,13 @@
       "ecosystem": 89,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "crewaiinc-crewai",
     "score": 87.5,
     "breakdown": {
-      "adoption": 91.81806792632383,
+      "adoption": 91.84085471130406,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1131,7 +1117,7 @@
       "ecosystem": 65,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "anomalyco-opencode",
@@ -1145,13 +1131,13 @@
       "ecosystem": 62,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "pgvector-pgvector",
     "score": 87.4,
     "breakdown": {
-      "adoption": 85.66532961100056,
+      "adoption": 85.68795055748203,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1159,13 +1145,13 @@
       "ecosystem": 77,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "langgenius-dify",
     "score": 87.3,
     "breakdown": {
-      "adoption": 98.14698634413433,
+      "adoption": 98.16328152661877,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1173,13 +1159,13 @@
       "ecosystem": 64,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "pydantic-pydantic-ai",
     "score": 87.3,
     "breakdown": {
-      "adoption": 84.9701945247885,
+      "adoption": 85.00291817781637,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1187,13 +1173,13 @@
       "ecosystem": 58,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "567-labs-instructor",
     "score": 87.2,
     "breakdown": {
-      "adoption": 82.26410830948217,
+      "adoption": 82.27100747053427,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1201,13 +1187,13 @@
       "ecosystem": 56,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "browser-use-browser-use",
     "score": 87.2,
     "breakdown": {
-      "adoption": 96.3133673950726,
+      "adoption": 96.34189994576677,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1215,13 +1201,13 @@
       "ecosystem": 71,
       "usefulness": 77
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "neuml-txtai",
     "score": 87.2,
     "breakdown": {
-      "adoption": 82.07454047249422,
+      "adoption": 82.09204663384145,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1229,13 +1215,13 @@
       "ecosystem": 62,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "agno-agi-agno",
     "score": 87.1,
     "breakdown": {
-      "adoption": 89.55258201349817,
+      "adoption": 89.56369671865022,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1243,13 +1229,13 @@
       "ecosystem": 71,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ml-explore-mlx",
     "score": 87.1,
     "breakdown": {
-      "adoption": 87.00923671427212,
+      "adoption": 87.02432358061414,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1257,27 +1243,13 @@
       "ecosystem": 62,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
-  },
-  {
-    "id": "mlc-ai-web-llm",
-    "score": 86.9,
-    "breakdown": {
-      "adoption": 84.32407382382232,
-      "maintenance": 100,
-      "activity": 100,
-      "documentation": 100,
-      "maturity": 70,
-      "ecosystem": 56,
-      "usefulness": 90
-    },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "dottxt-ai-outlines",
     "score": 86.7,
     "breakdown": {
-      "adoption": 83.07440921173404,
+      "adoption": 83.07684693805481,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1285,13 +1257,13 @@
       "ecosystem": 56,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "google-flax",
     "score": 86.5,
     "breakdown": {
-      "adoption": 78.01377989820554,
+      "adoption": 78.01466350854648,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1299,13 +1271,13 @@
       "ecosystem": 62,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "openai-codex",
     "score": 86.5,
     "breakdown": {
-      "adoption": 97.03948164904581,
+      "adoption": 97.07255031017323,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1313,13 +1285,13 @@
       "ecosystem": 56,
       "usefulness": 75
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ai-dynamo-dynamo",
     "score": 86.4,
     "breakdown": {
-      "adoption": 79.00913904111891,
+      "adoption": 79.04318066480373,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1327,13 +1299,13 @@
       "ecosystem": 81,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "modelcontextprotocol-inspector",
     "score": 86.3,
     "breakdown": {
-      "adoption": 80.84671187712375,
+      "adoption": 80.87411220028926,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1341,13 +1313,27 @@
       "ecosystem": 71,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "openai-whisper",
+    "score": 86.3,
+    "breakdown": {
+      "adoption": 95.87120638197402,
+      "maintenance": 100,
+      "activity": 50,
+      "documentation": 100,
+      "maturity": 100,
+      "ecosystem": 73,
+      "usefulness": 88
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "netflix-metaflow",
     "score": 86.2,
     "breakdown": {
-      "adoption": 80.23542482789777,
+      "adoption": 80.24609751306676,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1355,13 +1341,13 @@
       "ecosystem": 56,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "qwenlm-qwen-code",
     "score": 86.1,
     "breakdown": {
-      "adoption": 87.37672663376247,
+      "adoption": 87.40228901263936,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1369,27 +1355,13 @@
       "ecosystem": 70,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
-  },
-  {
-    "id": "bentoml-bentoml",
-    "score": 86,
-    "breakdown": {
-      "adoption": 79.27807335692546,
-      "maintenance": 100,
-      "activity": 100,
-      "documentation": 100,
-      "maturity": 70,
-      "ecosystem": 56,
-      "usefulness": 90
-    },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "flyteorg-flyte",
     "score": 85.8,
     "breakdown": {
-      "adoption": 78.38392410373302,
+      "adoption": 78.38809706987954,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1397,13 +1369,13 @@
       "ecosystem": 56,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "google-gemini-gemini-cli",
     "score": 85.8,
     "breakdown": {
-      "adoption": 95.58287752339649,
+      "adoption": 95.60238676747028,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1411,13 +1383,41 @@
       "ecosystem": 64,
       "usefulness": 82
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "mozilla-ai-llamafile",
+    "score": 85.7,
+    "breakdown": {
+      "adoption": 86.42056329552962,
+      "maintenance": 100,
+      "activity": 100,
+      "documentation": 75,
+      "maturity": 90,
+      "ecosystem": 56,
+      "usefulness": 83
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "nvidia-transformerengine",
+    "score": 85.7,
+    "breakdown": {
+      "adoption": 73.40218759773572,
+      "maintenance": 100,
+      "activity": 100,
+      "documentation": 100,
+      "maturity": 70,
+      "ecosystem": 62,
+      "usefulness": 90
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "wandb-wandb",
     "score": 85.7,
     "breakdown": {
-      "adoption": 80.82264168843025,
+      "adoption": 80.82952796521161,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1425,13 +1425,13 @@
       "ecosystem": 62,
       "usefulness": 72
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "eleutherai-lm-evaluation-harness",
     "score": 85.6,
     "breakdown": {
-      "adoption": 82.44652572565963,
+      "adoption": 82.46618516157153,
       "maintenance": 100,
       "activity": 85,
       "documentation": 75,
@@ -1439,27 +1439,27 @@
       "ecosystem": 77,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
-    "id": "nvidia-transformerengine",
-    "score": 85.6,
+    "id": "lightning-ai-litgpt",
+    "score": 85.5,
     "breakdown": {
-      "adoption": 73.38422668967058,
+      "adoption": 82.0868470116437,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
       "maturity": 70,
-      "ecosystem": 62,
-      "usefulness": 90
+      "ecosystem": 56,
+      "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "aaif-goose-goose",
     "score": 85.4,
     "breakdown": {
-      "adoption": 91.35284933195247,
+      "adoption": 91.37913713989616,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1467,13 +1467,13 @@
       "ecosystem": 64,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "fishaudio-fish-speech",
     "score": 85.4,
     "breakdown": {
-      "adoption": 87.95702970333394,
+      "adoption": 87.98118276098104,
       "maintenance": 100,
       "activity": 85,
       "documentation": 75,
@@ -1481,13 +1481,13 @@
       "ecosystem": 79,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "microsoft-phicookbook",
     "score": 85.2,
     "breakdown": {
-      "adoption": 73.88764771851021,
+      "adoption": 73.88931231982974,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1495,13 +1495,13 @@
       "ecosystem": 62,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "sdv-dev-sdv",
     "score": 85.2,
     "breakdown": {
-      "adoption": 73.36801942352034,
+      "adoption": 73.37162452445824,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1509,27 +1509,13 @@
       "ecosystem": 58,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
-  },
-  {
-    "id": "chatgptnextweb-nextchat",
-    "score": 85,
-    "breakdown": {
-      "adoption": 94.23967886320371,
-      "maintenance": 100,
-      "activity": 85,
-      "documentation": 75,
-      "maturity": 90,
-      "ecosystem": 50,
-      "usefulness": 90
-    },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "swe-bench-swe-bench",
     "score": 85,
     "breakdown": {
-      "adoption": 76.9527762357483,
+      "adoption": 76.9952763636365,
       "maintenance": 100,
       "activity": 70,
       "documentation": 100,
@@ -1537,13 +1523,13 @@
       "ecosystem": 71,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ukgovernmentbeis-inspect-ai",
     "score": 84.8,
     "breakdown": {
-      "adoption": 72.90671167459708,
+      "adoption": 73.04269298205838,
       "maintenance": 100,
       "activity": 100,
       "documentation": 100,
@@ -1551,27 +1537,13 @@
       "ecosystem": 64,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
-  },
-  {
-    "id": "microsoft-agent-framework",
-    "score": 84.7,
-    "breakdown": {
-      "adoption": 82.5057703810682,
-      "maintenance": 100,
-      "activity": 85,
-      "documentation": 75,
-      "maturity": 80,
-      "ecosystem": 81,
-      "usefulness": 85
-    },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "swivid-f5-tts",
     "score": 84.6,
     "breakdown": {
-      "adoption": 82.93143713685595,
+      "adoption": 82.94927406995367,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1579,13 +1551,27 @@
       "ecosystem": 70,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "mlc-ai-web-llm",
+    "score": 84.5,
+    "breakdown": {
+      "adoption": 84.33211921225218,
+      "maintenance": 100,
+      "activity": 85,
+      "documentation": 100,
+      "maturity": 70,
+      "ecosystem": 56,
+      "usefulness": 90
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ggml-org-ggml",
     "score": 84.4,
     "breakdown": {
-      "adoption": 83.16320135460299,
+      "adoption": 83.21152603959848,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1593,13 +1579,13 @@
       "ecosystem": 56,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "huggingface-datatrove",
     "score": 84.4,
     "breakdown": {
-      "adoption": 73.05216298987312,
+      "adoption": 73.06539791551086,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1607,13 +1593,13 @@
       "ecosystem": 81,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "sgl-project-sglang",
     "score": 84,
     "breakdown": {
-      "adoption": 88.8956339285049,
+      "adoption": 88.94318160712076,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1621,13 +1607,13 @@
       "ecosystem": 64,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "google-adk-python",
     "score": 83.9,
     "breakdown": {
-      "adoption": 85.26301994429846,
+      "adoption": 85.30441638478315,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1635,13 +1621,13 @@
       "ecosystem": 70,
       "usefulness": 77
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "nvidia-nemo-curator",
     "score": 83.7,
     "breakdown": {
-      "adoption": 69.11236773895519,
+      "adoption": 69.13312532601964,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1649,13 +1635,27 @@
       "ecosystem": 81,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "bentoml-bentoml",
+    "score": 83.6,
+    "breakdown": {
+      "adoption": 79.28825440847302,
+      "maintenance": 100,
+      "activity": 85,
+      "documentation": 100,
+      "maturity": 70,
+      "ecosystem": 56,
+      "usefulness": 90
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "mcp-use-mcp-use",
     "score": 83.5,
     "breakdown": {
-      "adoption": 80.63154152055955,
+      "adoption": 80.65338120372098,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1663,13 +1663,13 @@
       "ecosystem": 64,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "hao-ai-lab-fastvideo",
     "score": 83.3,
     "breakdown": {
-      "adoption": 75.30758156892199,
+      "adoption": 75.31828287273058,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1677,27 +1677,13 @@
       "ecosystem": 70,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
-  },
-  {
-    "id": "mozilla-ai-llamafile",
-    "score": 83.3,
-    "breakdown": {
-      "adoption": 86.40961326119063,
-      "maintenance": 100,
-      "activity": 85,
-      "documentation": 75,
-      "maturity": 90,
-      "ecosystem": 56,
-      "usefulness": 83
-    },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "camel-ai-camel",
     "score": 83.1,
     "breakdown": {
-      "adoption": 83.85869697361058,
+      "adoption": 83.86085824005956,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1705,13 +1691,13 @@
       "ecosystem": 56,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "chatboxai-chatbox",
     "score": 83.1,
     "breakdown": {
-      "adoption": 89.43655475265705,
+      "adoption": 89.44786902017393,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1719,13 +1705,13 @@
       "ecosystem": 50,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "hpcaitech-colossalai",
     "score": 83.1,
     "breakdown": {
-      "adoption": 89.25940951362007,
+      "adoption": 89.25972399947442,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1733,27 +1719,13 @@
       "ecosystem": 56,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
-  },
-  {
-    "id": "lightning-ai-litgpt",
-    "score": 83.1,
-    "breakdown": {
-      "adoption": 82.08353599900391,
-      "maintenance": 100,
-      "activity": 85,
-      "documentation": 100,
-      "maturity": 70,
-      "ecosystem": 56,
-      "usefulness": 83
-    },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "flashinfer-ai-flashinfer",
     "score": 83,
     "breakdown": {
-      "adoption": 77.70988746178136,
+      "adoption": 77.7394481125209,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1761,13 +1733,13 @@
       "ecosystem": 64,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "significant-gravitas-autogpt",
     "score": 83,
     "breakdown": {
-      "adoption": 99.11998653622082,
+      "adoption": 99.12289318257685,
       "maintenance": 100,
       "activity": 100,
       "documentation": 45,
@@ -1775,27 +1747,13 @@
       "ecosystem": 54,
       "usefulness": 75
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
-  },
-  {
-    "id": "stanford-crfm-helm",
-    "score": 83,
-    "breakdown": {
-      "adoption": 72.11324396114384,
-      "maintenance": 100,
-      "activity": 70,
-      "documentation": 100,
-      "maturity": 90,
-      "ecosystem": 62,
-      "usefulness": 90
-    },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "vllm-project-llm-compressor",
     "score": 83,
     "breakdown": {
-      "adoption": 74.03578385157658,
+      "adoption": 74.04554084375782,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1803,13 +1761,13 @@
       "ecosystem": 70,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "llm-d-llm-d",
     "score": 82.9,
     "breakdown": {
-      "adoption": 75.96415540141604,
+      "adoption": 76.00638253380805,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1817,41 +1775,13 @@
       "ecosystem": 66,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
-  },
-  {
-    "id": "mlc-ai-mlc-llm",
-    "score": 82.9,
-    "breakdown": {
-      "adoption": 85.5457501632284,
-      "maintenance": 100,
-      "activity": 100,
-      "documentation": 75,
-      "maturity": 60,
-      "ecosystem": 62,
-      "usefulness": 85
-    },
-    "computedAt": "2026-11-29T14:42:57.367Z"
-  },
-  {
-    "id": "m-bain-whisperx",
-    "score": 82.8,
-    "breakdown": {
-      "adoption": 86.27675676244375,
-      "maintenance": 100,
-      "activity": 100,
-      "documentation": 75,
-      "maturity": 70,
-      "ecosystem": 58,
-      "usefulness": 78
-    },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ml-explore-mlx-lm",
-    "score": 82.8,
+    "score": 82.9,
     "breakdown": {
-      "adoption": 78.37807745668377,
+      "adoption": 78.43299559226105,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1859,13 +1789,13 @@
       "ecosystem": 62,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ag2ai-ag2",
     "score": 82.6,
     "breakdown": {
-      "adoption": 75.60588410941395,
+      "adoption": 75.62376332887067,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1873,13 +1803,27 @@
       "ecosystem": 64,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.658Z"
+  },
+  {
+    "id": "chatgptnextweb-nextchat",
+    "score": 82.6,
+    "breakdown": {
+      "adoption": 94.23967886320371,
+      "maintenance": 100,
+      "activity": 70,
+      "documentation": 75,
+      "maturity": 90,
+      "ecosystem": 50,
+      "usefulness": 90
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "helicone-helicone",
     "score": 82.6,
     "breakdown": {
-      "adoption": 76.98803984450788,
+      "adoption": 76.9952763636365,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1887,13 +1831,13 @@
       "ecosystem": 56,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "vllm-project-aibrix",
     "score": 82.6,
     "breakdown": {
-      "adoption": 75.75881469143825,
+      "adoption": 75.78126102109498,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1901,13 +1845,13 @@
       "ecosystem": 64,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "lostruins-koboldcpp",
     "score": 82.4,
     "breakdown": {
-      "adoption": 81.41601866874404,
+      "adoption": 81.43433892532433,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1915,13 +1859,13 @@
       "ecosystem": 56,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "openrlhf-openrlhf",
     "score": 82.4,
     "breakdown": {
-      "adoption": 80.12325202384537,
+      "adoption": 80.13155674906628,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1929,13 +1873,13 @@
       "ecosystem": 64,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "mark3labs-mcp-go",
     "score": 82.3,
     "breakdown": {
-      "adoption": 79.49775764670187,
+      "adoption": 79.51672862113699,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1943,13 +1887,13 @@
       "ecosystem": 56,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "modelcontextprotocol-registry",
     "score": 82.1,
     "breakdown": {
-      "adoption": 78.13546642970311,
+      "adoption": 78.16229792104403,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1957,13 +1901,13 @@
       "ecosystem": 64,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "modelcontextprotocol-go-sdk",
     "score": 82,
     "breakdown": {
-      "adoption": 75.99795897659854,
+      "adoption": 76.03996826137691,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1971,13 +1915,27 @@
       "ecosystem": 64,
       "usefulness": 80
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "microsoft-agent-framework",
+    "score": 81.9,
+    "breakdown": {
+      "adoption": 53.86517862303777,
+      "maintenance": 100,
+      "activity": 100,
+      "documentation": 75,
+      "maturity": 80,
+      "ecosystem": 81,
+      "usefulness": 85
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "huggingface-chat-ui",
     "score": 81.8,
     "breakdown": {
-      "adoption": 80.65868250651882,
+      "adoption": 80.66280276151046,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1985,13 +1943,13 @@
       "ecosystem": 50,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "modelscope-diffsynth-studio",
     "score": 81.8,
     "breakdown": {
-      "adoption": 81.93034990378182,
+      "adoption": 81.94099754203845,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -1999,13 +1957,27 @@
       "ecosystem": 56,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "mcmonkeyprojects-swarmui",
+    "score": 81.6,
+    "breakdown": {
+      "adoption": 75.2982034859451,
+      "maintenance": 100,
+      "activity": 100,
+      "documentation": 75,
+      "maturity": 70,
+      "ecosystem": 64,
+      "usefulness": 78
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ai-hypercomputer-maxtext",
     "score": 81.5,
     "breakdown": {
-      "adoption": 70.92727387256814,
+      "adoption": 70.9586687151558,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -2013,27 +1985,13 @@
       "ecosystem": 70,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
-  },
-  {
-    "id": "mcmonkeyprojects-swarmui",
-    "score": 81.5,
-    "breakdown": {
-      "adoption": 75.25650892137968,
-      "maintenance": 100,
-      "activity": 100,
-      "documentation": 75,
-      "maturity": 70,
-      "ecosystem": 64,
-      "usefulness": 78
-    },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "opennmt-ctranslate2",
     "score": 81.5,
     "breakdown": {
-      "adoption": 75.18323622006103,
+      "adoption": 75.19550571307946,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -2041,13 +1999,13 @@
       "ecosystem": 64,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "internlm-lmdeploy",
     "score": 81.2,
     "breakdown": {
-      "adoption": 78.67615066783898,
+      "adoption": 78.6825334408944,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -2055,13 +2013,13 @@
       "ecosystem": 56,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "traceloop-openllmetry",
     "score": 81.1,
     "breakdown": {
-      "adoption": 78.17782693251809,
+      "adoption": 78.18557757855855,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -2069,13 +2027,13 @@
       "ecosystem": 56,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "acly-krita-ai-diffusion",
     "score": 80.9,
     "breakdown": {
-      "adoption": 80.60012954020313,
+      "adoption": 80.61733598944568,
       "maintenance": 70,
       "activity": 100,
       "documentation": 100,
@@ -2083,13 +2041,13 @@
       "ecosystem": 56,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "lucidrains-x-transformers",
     "score": 80.8,
     "breakdown": {
-      "adoption": 76.63961496694054,
+      "adoption": 76.63852368337511,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -2097,13 +2055,13 @@
       "ecosystem": 56,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "giskard-ai-giskard-oss",
     "score": 80.7,
     "breakdown": {
-      "adoption": 76.64615883211013,
+      "adoption": 76.66357707037115,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -2111,13 +2069,13 @@
       "ecosystem": 56,
       "usefulness": 77
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "khoj-ai-khoj",
     "score": 80.7,
     "breakdown": {
-      "adoption": 88.74525961336374,
+      "adoption": 88.76004676468418,
       "maintenance": 100,
       "activity": 50,
       "documentation": 100,
@@ -2125,13 +2083,13 @@
       "ecosystem": 64,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "open-telemetry-semantic-conventions",
     "score": 80.7,
     "breakdown": {
-      "adoption": 62.65783133934741,
+      "adoption": 62.72283675487098,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -2139,13 +2097,13 @@
       "ecosystem": 56,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "truera-trulens",
     "score": 80.6,
     "breakdown": {
-      "adoption": 73.53885249992915,
+      "adoption": 73.55288841643589,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -2153,13 +2111,13 @@
       "ecosystem": 60,
       "usefulness": 77
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "vladmandic-sdnext",
     "score": 80.6,
     "breakdown": {
-      "adoption": 78.02525749471953,
+      "adoption": 78.02878499838148,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -2167,13 +2125,41 @@
       "ecosystem": 62,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "mlc-ai-mlc-llm",
+    "score": 80.5,
+    "breakdown": {
+      "adoption": 85.5737751724852,
+      "maintenance": 100,
+      "activity": 85,
+      "documentation": 75,
+      "maturity": 60,
+      "ecosystem": 62,
+      "usefulness": 85
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "m-bain-whisperx",
+    "score": 80.4,
+    "breakdown": {
+      "adoption": 86.35974094515764,
+      "maintenance": 100,
+      "activity": 85,
+      "documentation": 75,
+      "maturity": 70,
+      "ecosystem": 58,
+      "usefulness": 78
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "state-spaces-mamba",
     "score": 80.2,
     "breakdown": {
-      "adoption": 84.19089714121796,
+      "adoption": 84.19466200797966,
       "maintenance": 100,
       "activity": 85,
       "documentation": 45,
@@ -2181,13 +2167,13 @@
       "ecosystem": 71,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "continuedev-continue",
     "score": 79.9,
     "breakdown": {
-      "adoption": 88.45061417805235,
+      "adoption": 88.45719808272118,
       "maintenance": 15,
       "activity": 100,
       "documentation": 100,
@@ -2195,13 +2181,27 @@
       "ecosystem": 79,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "stanford-crfm-helm",
+    "score": 79.8,
+    "breakdown": {
+      "adoption": 72.12852833906192,
+      "maintenance": 100,
+      "activity": 50,
+      "documentation": 100,
+      "maturity": 90,
+      "ecosystem": 62,
+      "usefulness": 90
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "cursortouch-windows-mcp",
     "score": 78.9,
     "breakdown": {
-      "adoption": 81.34380828009208,
+      "adoption": 81.47498251771526,
       "maintenance": 100,
       "activity": 100,
       "documentation": 45,
@@ -2209,27 +2209,13 @@
       "ecosystem": 66,
       "usefulness": 75
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
-  },
-  {
-    "id": "sillytavern-sillytavern",
-    "score": 78.6,
-    "breakdown": {
-      "adoption": 88.38278767547685,
-      "maintenance": 70,
-      "activity": 100,
-      "documentation": 75,
-      "maturity": 80,
-      "ecosystem": 50,
-      "usefulness": 78
-    },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "eleutherai-gpt-neox",
     "score": 78.2,
     "breakdown": {
-      "adoption": 78.104167954947,
+      "adoption": 78.10503939060192,
       "maintenance": 70,
       "activity": 100,
       "documentation": 75,
@@ -2237,13 +2223,13 @@
       "ecosystem": 62,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "aider-ai-aider",
     "score": 77.9,
     "breakdown": {
-      "adoption": 90.5244262917011,
+      "adoption": 90.5338724474314,
       "maintenance": 70,
       "activity": 30,
       "documentation": 100,
@@ -2251,13 +2237,13 @@
       "ecosystem": 79,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "blinkdl-rwkv-lm",
     "score": 77.6,
     "breakdown": {
-      "adoption": 82.55172454244978,
+      "adoption": 82.5543658793809,
       "maintenance": 100,
       "activity": 85,
       "documentation": 45,
@@ -2265,13 +2251,13 @@
       "ecosystem": 62,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "facebookresearch-seamless-communication",
     "score": 77.6,
     "breakdown": {
-      "adoption": 81.14031712675319,
+      "adoption": 81.14359729662537,
       "maintenance": 100,
       "activity": 70,
       "documentation": 75,
@@ -2279,13 +2265,13 @@
       "ecosystem": 64,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "kubeflow-kubeflow",
     "score": 77.6,
     "breakdown": {
-      "adoption": 83.05487449184369,
+      "adoption": 83.05691209382101,
       "maintenance": 70,
       "activity": 70,
       "documentation": 75,
@@ -2293,13 +2279,13 @@
       "ecosystem": 71,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "braintrustdata-autoevals",
     "score": 77.5,
     "breakdown": {
-      "adoption": 65.56139746910935,
+      "adoption": 65.59121178764207,
       "maintenance": 100,
       "activity": 100,
       "documentation": 75,
@@ -2307,13 +2293,13 @@
       "ecosystem": 48,
       "usefulness": 75
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "openai-tiktoken",
     "score": 77.2,
     "breakdown": {
-      "adoption": 84.43152713529722,
+      "adoption": 84.44701608200172,
       "maintenance": 70,
       "activity": 85,
       "documentation": 75,
@@ -2321,13 +2307,13 @@
       "ecosystem": 50,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "systran-faster-whisper",
     "score": 76.5,
     "breakdown": {
-      "adoption": 86.49694276370728,
+      "adoption": 86.53790428367543,
       "maintenance": 40,
       "activity": 100,
       "documentation": 75,
@@ -2335,13 +2321,27 @@
       "ecosystem": 79,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "sillytavern-sillytavern",
+    "score": 76.2,
+    "breakdown": {
+      "adoption": 88.4277859617043,
+      "maintenance": 70,
+      "activity": 85,
+      "documentation": 75,
+      "maturity": 80,
+      "ecosystem": 50,
+      "usefulness": 78
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "microsoft-bitnet",
     "score": 75.6,
     "breakdown": {
-      "adoption": 89.43089024135561,
+      "adoption": 89.45885866758937,
       "maintenance": 100,
       "activity": 50,
       "documentation": 75,
@@ -2349,13 +2349,13 @@
       "ecosystem": 70,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "rvc-project-retrieval-based-voice-conversion-webui",
     "score": 75,
     "breakdown": {
-      "adoption": 88.928143054347,
+      "adoption": 88.9487915103541,
       "maintenance": 100,
       "activity": 50,
       "documentation": 45,
@@ -2363,13 +2363,13 @@
       "ecosystem": 79,
       "usefulness": 75
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "dphnai-sonar",
     "score": 74.7,
     "breakdown": {
-      "adoption": 69.24272904251967,
+      "adoption": 69.24612462103207,
       "maintenance": 100,
       "activity": 100,
       "documentation": 45,
@@ -2377,13 +2377,13 @@
       "ecosystem": 58,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "tencent-hunyuan-hunyuanvideo",
     "score": 73.7,
     "breakdown": {
-      "adoption": 81.63050445341698,
+      "adoption": 81.64722043541599,
       "maintenance": 70,
       "activity": 70,
       "documentation": 75,
@@ -2391,13 +2391,13 @@
       "ecosystem": 71,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "mosaicml-streaming",
     "score": 73.2,
     "breakdown": {
-      "adoption": 67.97160498310103,
+      "adoption": 67.98397804898313,
       "maintenance": 70,
       "activity": 85,
       "documentation": 100,
@@ -2405,13 +2405,13 @@
       "ecosystem": 64,
       "usefulness": 75
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "microsoft-unilm",
     "score": 73.1,
     "breakdown": {
-      "adoption": 85.21082851893544,
+      "adoption": 85.21170668971956,
       "maintenance": 40,
       "activity": 70,
       "documentation": 75,
@@ -2419,13 +2419,13 @@
       "ecosystem": 79,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "tabbyml-tabby",
     "score": 73,
     "breakdown": {
-      "adoption": 87.96221290256923,
+      "adoption": 87.96106143686079,
       "maintenance": 70,
       "activity": 50,
       "documentation": 75,
@@ -2433,13 +2433,27 @@
       "ecosystem": 62,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "itzcrazykns-vane",
+    "score": 72.5,
+    "breakdown": {
+      "adoption": 88.76869951499998,
+      "maintenance": 40,
+      "activity": 100,
+      "documentation": 75,
+      "maturity": 60,
+      "ecosystem": 58,
+      "usefulness": 78
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "lightricks-ltx-video",
-    "score": 72.1,
+    "score": 72.2,
     "breakdown": {
-      "adoption": 80.92969920612317,
+      "adoption": 80.97753127558619,
       "maintenance": 40,
       "activity": 85,
       "documentation": 75,
@@ -2447,13 +2461,13 @@
       "ecosystem": 79,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "oobabooga-textgen",
     "score": 71.9,
     "breakdown": {
-      "adoption": 90.185828371371,
+      "adoption": 90.18555556190539,
       "maintenance": 70,
       "activity": 50,
       "documentation": 75,
@@ -2461,27 +2475,13 @@
       "ecosystem": 58,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
-  },
-  {
-    "id": "togethercomputer-redpajama-data",
-    "score": 71.8,
-    "breakdown": {
-      "adoption": 75.48455006504028,
-      "maintenance": 70,
-      "activity": 50,
-      "documentation": 75,
-      "maturity": 80,
-      "ecosystem": 79,
-      "usefulness": 78
-    },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "exo-explore-exo",
     "score": 71.3,
     "breakdown": {
-      "adoption": 90.30597485606921,
+      "adoption": 90.31467314763908,
       "maintenance": 70,
       "activity": 85,
       "documentation": 45,
@@ -2489,13 +2489,13 @@
       "ecosystem": 68,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "openai-clip",
     "score": 71.2,
     "breakdown": {
-      "adoption": 88.10062277678489,
+      "adoption": 88.10512985452486,
       "maintenance": 40,
       "activity": 30,
       "documentation": 100,
@@ -2503,13 +2503,13 @@
       "ecosystem": 77,
       "usefulness": 95
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "facebookresearch-sam2",
     "score": 70.2,
     "breakdown": {
-      "adoption": 84.59862692144674,
+      "adoption": 84.61115681320511,
       "maintenance": 70,
       "activity": 30,
       "documentation": 100,
@@ -2517,27 +2517,13 @@
       "ecosystem": 70,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
-  },
-  {
-    "id": "meta-pytorch-torchtune",
-    "score": 69.9,
-    "breakdown": {
-      "adoption": 76.48167527135226,
-      "maintenance": 15,
-      "activity": 100,
-      "documentation": 100,
-      "maturity": 60,
-      "ecosystem": 58,
-      "usefulness": 83
-    },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "quivrhq-quivr",
     "score": 69.9,
     "breakdown": {
-      "adoption": 88.97693300711227,
+      "adoption": 88.9775898348229,
       "maintenance": 15,
       "activity": 100,
       "documentation": 75,
@@ -2545,13 +2531,13 @@
       "ecosystem": 56,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "vibrantlabsai-ragas",
     "score": 69.9,
     "breakdown": {
-      "adoption": 83.25040398754632,
+      "adoption": 83.28196997167606,
       "maintenance": 40,
       "activity": 85,
       "documentation": 75,
@@ -2559,13 +2545,13 @@
       "ecosystem": 54,
       "usefulness": 70
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "wan-video-wan2-2",
     "score": 68.7,
     "breakdown": {
-      "adoption": 84.18507442767353,
+      "adoption": 84.26916773554657,
       "maintenance": 40,
       "activity": 70,
       "documentation": 75,
@@ -2573,13 +2559,27 @@
       "ecosystem": 65,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "togethercomputer-redpajama-data",
+    "score": 68.6,
+    "breakdown": {
+      "adoption": 75.48194377685647,
+      "maintenance": 70,
+      "activity": 30,
+      "documentation": 75,
+      "maturity": 80,
+      "ecosystem": 79,
+      "usefulness": 78
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "automatic1111-stable-diffusion-webui",
     "score": 68.4,
     "breakdown": {
-      "adoption": 98.27854457399182,
+      "adoption": 98.27866272114149,
       "maintenance": 40,
       "activity": 30,
       "documentation": 75,
@@ -2587,13 +2587,13 @@
       "ecosystem": 73,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "allenai-dolma",
     "score": 68.1,
     "breakdown": {
-      "adoption": 67.9384947861385,
+      "adoption": 67.94264277559961,
       "maintenance": 40,
       "activity": 50,
       "documentation": 100,
@@ -2601,13 +2601,13 @@
       "ecosystem": 79,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "hpcaitech-open-sora",
     "score": 67.8,
     "breakdown": {
-      "adoption": 87.14812713541144,
+      "adoption": 87.15247442768391,
       "maintenance": 40,
       "activity": 30,
       "documentation": 75,
@@ -2615,27 +2615,27 @@
       "ecosystem": 77,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
-    "id": "itzcrazykns-vane",
-    "score": 67.7,
+    "id": "meta-pytorch-torchtune",
+    "score": 67.5,
     "breakdown": {
-      "adoption": 88.7569901067345,
-      "maintenance": 40,
-      "activity": 70,
-      "documentation": 75,
+      "adoption": 76.48614562131567,
+      "maintenance": 15,
+      "activity": 85,
+      "documentation": 100,
       "maturity": 60,
       "ecosystem": 58,
-      "usefulness": 78
+      "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "genmoai-mochi",
     "score": 66.9,
     "breakdown": {
-      "adoption": 73.6451202530869,
+      "adoption": 73.6537543394781,
       "maintenance": 40,
       "activity": 85,
       "documentation": 75,
@@ -2643,13 +2643,13 @@
       "ecosystem": 56,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "llava-vl-llava-next",
     "score": 65.8,
     "breakdown": {
-      "adoption": 75.13667512511128,
+      "adoption": 75.1339258458012,
       "maintenance": 70,
       "activity": 50,
       "documentation": 75,
@@ -2657,13 +2657,13 @@
       "ecosystem": 60,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "facebookresearch-audiocraft",
     "score": 65.6,
     "breakdown": {
-      "adoption": 85.69963902698933,
+      "adoption": 85.70452565457776,
       "maintenance": 40,
       "activity": 30,
       "documentation": 75,
@@ -2671,27 +2671,13 @@
       "ecosystem": 71,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
-  },
-  {
-    "id": "lllyasviel-fooocus",
-    "score": 65.1,
-    "breakdown": {
-      "adoption": 90.98578575887142,
-      "maintenance": 40,
-      "activity": 30,
-      "documentation": 75,
-      "maturity": 70,
-      "ecosystem": 71,
-      "usefulness": 83
-    },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "opengvlab-internvl",
     "score": 64.7,
     "breakdown": {
-      "adoption": 80.11237599943003,
+      "adoption": 80.11493669805913,
       "maintenance": 40,
       "activity": 10,
       "documentation": 100,
@@ -2699,13 +2685,13 @@
       "ecosystem": 77,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "haotian-liu-llava",
     "score": 64.1,
     "breakdown": {
-      "adoption": 85.99380800027113,
+      "adoption": 85.99614389364292,
       "maintenance": 15,
       "activity": 10,
       "documentation": 100,
@@ -2713,13 +2699,13 @@
       "ecosystem": 77,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "facebookresearch-segment-anything",
     "score": 63.8,
     "breakdown": {
-      "adoption": 91.12932219127192,
+      "adoption": 91.13238974268135,
       "maintenance": 15,
       "activity": 10,
       "documentation": 100,
@@ -2727,13 +2713,13 @@
       "ecosystem": 77,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "wan-video-wan2-1",
     "score": 63.8,
     "breakdown": {
-      "adoption": 83.65263968940164,
+      "adoption": 83.67268863548654,
       "maintenance": 40,
       "activity": 30,
       "documentation": 75,
@@ -2741,13 +2727,13 @@
       "ecosystem": 79,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "zai-org-cogvideo",
     "score": 63.7,
     "breakdown": {
-      "adoption": 81.8258591845605,
+      "adoption": 81.83422140814884,
       "maintenance": 40,
       "activity": 10,
       "documentation": 75,
@@ -2755,13 +2741,13 @@
       "ecosystem": 77,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "qwenlm-qwen3-vl",
     "score": 62.8,
     "breakdown": {
-      "adoption": 84.60473423827047,
+      "adoption": 84.61340321932605,
       "maintenance": 40,
       "activity": 30,
       "documentation": 75,
@@ -2769,13 +2755,27 @@
       "ecosystem": 77,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
+  },
+  {
+    "id": "lllyasviel-fooocus",
+    "score": 61.9,
+    "breakdown": {
+      "adoption": 90.99362261646232,
+      "maintenance": 40,
+      "activity": 10,
+      "documentation": 75,
+      "maturity": 70,
+      "ecosystem": 71,
+      "usefulness": 83
+    },
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ailab-cvc-videocrafter",
     "score": 61.8,
     "breakdown": {
-      "adoption": 75.63523125458175,
+      "adoption": 75.64413681608974,
       "maintenance": 40,
       "activity": 30,
       "documentation": 75,
@@ -2783,13 +2783,13 @@
       "ecosystem": 54,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "stability-ai-generative-models",
     "score": 61.7,
     "breakdown": {
-      "adoption": 86.55435996004175,
+      "adoption": 86.55555078670231,
       "maintenance": 40,
       "activity": 30,
       "documentation": 45,
@@ -2797,13 +2797,13 @@
       "ecosystem": 77,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "coqui-ai-tts",
     "score": 61.4,
     "breakdown": {
-      "adoption": 89.98216697967055,
+      "adoption": 89.98652826079069,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -2811,13 +2811,13 @@
       "ecosystem": 79,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "deepseek-ai-deepseek-v3",
     "score": 60.4,
     "breakdown": {
-      "adoption": 95.31436420336941,
+      "adoption": 95.31653647229764,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -2825,13 +2825,13 @@
       "ecosystem": 71,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "lastmile-ai-mcp-agent",
     "score": 60.2,
     "breakdown": {
-      "adoption": 79.01444610229109,
+      "adoption": 79.01747676865352,
       "maintenance": 40,
       "activity": 30,
       "documentation": 75,
@@ -2839,13 +2839,13 @@
       "ecosystem": 56,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "karpathy-nanogpt",
     "score": 58.6,
     "breakdown": {
-      "adoption": 92.21271471560281,
+      "adoption": 92.23286930551278,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -2853,13 +2853,13 @@
       "ecosystem": 71,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "vision-cair-minigpt-4",
     "score": 58.3,
     "breakdown": {
-      "adoption": 86.11137348191612,
+      "adoption": 86.10831339391095,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -2867,13 +2867,13 @@
       "ecosystem": 69,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "salesforce-lavis",
     "score": 57.8,
     "breakdown": {
-      "adoption": 80.77018249004809,
+      "adoption": 80.76902478305578,
       "maintenance": 5,
       "activity": 5,
       "documentation": 100,
@@ -2881,13 +2881,13 @@
       "ecosystem": 77,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "guoyww-animatediff",
     "score": 57.7,
     "breakdown": {
-      "adoption": 81.35175366128016,
+      "adoption": 81.35387079396975,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -2895,13 +2895,13 @@
       "ecosystem": 71,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "nomic-ai-gpt4all",
     "score": 57.7,
     "breakdown": {
-      "adoption": 93.32597828461861,
+      "adoption": 93.32547287312343,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -2909,13 +2909,13 @@
       "ecosystem": 56,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "harvardnlp-annotated-transformer",
     "score": 57.1,
     "breakdown": {
-      "adoption": 78.22590403064626,
+      "adoption": 78.23445201406477,
       "maintenance": 15,
       "activity": 10,
       "documentation": 100,
@@ -2923,13 +2923,13 @@
       "ecosystem": 50,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "openai-swarm",
     "score": 57.1,
     "breakdown": {
-      "adoption": 85.19177235810196,
+      "adoption": 85.19764173162142,
       "maintenance": 40,
       "activity": 30,
       "documentation": 45,
@@ -2937,13 +2937,13 @@
       "ecosystem": 56,
       "usefulness": 72
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "xinntao-real-esrgan",
     "score": 56.9,
     "breakdown": {
-      "adoption": 88.6527188531228,
+      "adoption": 88.69315288144965,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -2951,13 +2951,13 @@
       "ecosystem": 56,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "hzwer-eccv2022-rife",
     "score": 56.8,
     "breakdown": {
-      "adoption": 76.39275139193282,
+      "adoption": 76.40859880916591,
       "maintenance": 40,
       "activity": 10,
       "documentation": 75,
@@ -2965,13 +2965,13 @@
       "ecosystem": 56,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "idea-research-grounded-sam-2",
     "score": 56.8,
     "breakdown": {
-      "adoption": 73.74287693336748,
+      "adoption": 73.74968227974617,
       "maintenance": 40,
       "activity": 10,
       "documentation": 75,
@@ -2979,13 +2979,13 @@
       "ecosystem": 62,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "suno-ai-bark",
     "score": 56.7,
     "breakdown": {
-      "adoption": 88.93624505024393,
+      "adoption": 88.93525351032898,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -2993,13 +2993,13 @@
       "ecosystem": 62,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "black-forest-labs-flux",
     "score": 55.2,
     "breakdown": {
-      "adoption": 86.2466117869685,
+      "adoption": 86.24985719982266,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -3007,13 +3007,13 @@
       "ecosystem": 71,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "karpathy-mingpt",
     "score": 55.2,
     "breakdown": {
-      "adoption": 85.98627552999837,
+      "adoption": 85.99095188154968,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -3021,13 +3021,13 @@
       "ecosystem": 56,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "openai-evals",
     "score": 55.1,
     "breakdown": {
-      "adoption": 84.45721207701904,
+      "adoption": 84.4641099857336,
       "maintenance": 40,
       "activity": 30,
       "documentation": 45,
@@ -3035,13 +3035,13 @@
       "ecosystem": 54,
       "usefulness": 60
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "myshell-ai-openvoice",
     "score": 54.3,
     "breakdown": {
-      "adoption": 88.75817897747939,
+      "adoption": 88.76310198907873,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -3049,13 +3049,13 @@
       "ecosystem": 62,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "meta-llama-synthetic-data-kit",
     "score": 54.1,
     "breakdown": {
-      "adoption": 68.29376789321381,
+      "adoption": 68.30946529172138,
       "maintenance": 40,
       "activity": 10,
       "documentation": 75,
@@ -3063,13 +3063,13 @@
       "ecosystem": 66,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "lllyasviel-controlnet",
     "score": 53.1,
     "breakdown": {
-      "adoption": 88.0029586305437,
+      "adoption": 88.00467468198144,
       "maintenance": 15,
       "activity": 10,
       "documentation": 45,
@@ -3077,13 +3077,13 @@
       "ecosystem": 73,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "idea-research-groundingdino",
     "score": 53,
     "breakdown": {
-      "adoption": 80.48867707886468,
+      "adoption": 80.49532167024367,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -3091,13 +3091,13 @@
       "ecosystem": 62,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "state-spaces-s4",
     "score": 53,
     "breakdown": {
-      "adoption": 72.018559197842,
+      "adoption": 72.02520995618235,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -3105,13 +3105,13 @@
       "ecosystem": 56,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "tencent-ailab-ip-adapter",
     "score": 53,
     "breakdown": {
-      "adoption": 77.41247762200189,
+      "adoption": 77.42022596335966,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -3119,7 +3119,7 @@
       "ecosystem": 56,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "huggingface-text-generation-inference",
@@ -3133,13 +3133,13 @@
       "ecosystem": 54,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "qwenlm-qwen-vl",
     "score": 52.7,
     "breakdown": {
-      "adoption": 77.42022596335966,
+      "adoption": 77.41732141524204,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -3147,7 +3147,7 @@
       "ecosystem": 54,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "microsoft-autogen",
@@ -3161,13 +3161,13 @@
       "ecosystem": 56,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "instantx-research-instantid",
     "score": 52.2,
     "breakdown": {
-      "adoption": 81.18283104469651,
+      "adoption": 81.18391750521079,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -3175,13 +3175,13 @@
       "ecosystem": 56,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "roocodeinc-roo-code",
     "score": 52,
     "breakdown": {
-      "adoption": 85.76691415736738,
+      "adoption": 85.76422569328378,
       "maintenance": 5,
       "activity": 5,
       "documentation": 75,
@@ -3189,7 +3189,7 @@
       "ecosystem": 56,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "determined-ai-determined",
@@ -3203,7 +3203,7 @@
       "ecosystem": 56,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "datadreamer-dev-datadreamer",
@@ -3217,7 +3217,7 @@
       "ecosystem": 64,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "langchain-ai-langchain-mcp-adapters",
@@ -3231,13 +3231,13 @@
       "ecosystem": 56,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "doubiiu-dynamicrafter",
     "score": 51.3,
     "breakdown": {
-      "adoption": 72.16983464376334,
+      "adoption": 72.17416747879406,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -3245,13 +3245,13 @@
       "ecosystem": 62,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "answerdotai-ragatouille",
     "score": 51.2,
     "breakdown": {
-      "adoption": 73.99660908719582,
+      "adoption": 73.99988266376147,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -3259,13 +3259,13 @@
       "ecosystem": 56,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "deepseek-ai-deepseek-vl2",
     "score": 50.8,
     "breakdown": {
-      "adoption": 76.01119110920891,
+      "adoption": 76.01239269866701,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -3273,13 +3273,13 @@
       "ecosystem": 60,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "allenai-molmo",
     "score": 50,
     "breakdown": {
-      "adoption": 64.66585407933272,
+      "adoption": 64.6795542257671,
       "maintenance": 15,
       "activity": 10,
       "documentation": 75,
@@ -3287,7 +3287,7 @@
       "ecosystem": 70,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "smol-ai-developer",
@@ -3301,13 +3301,13 @@
       "ecosystem": 60,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "rhasspy-piper",
     "score": 48.9,
     "breakdown": {
-      "adoption": 80.81862132942234,
+      "adoption": 80.82321582294158,
       "maintenance": 5,
       "activity": 5,
       "documentation": 75,
@@ -3315,13 +3315,13 @@
       "ecosystem": 58,
       "usefulness": 90
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "facebookresearch-demucs",
     "score": 48.8,
     "breakdown": {
-      "adoption": 80.27426462639797,
+      "adoption": 80.27925938779163,
       "maintenance": 5,
       "activity": 5,
       "documentation": 75,
@@ -3329,13 +3329,13 @@
       "ecosystem": 56,
       "usefulness": 83
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "mosaicml-llm-foundry",
     "score": 48.3,
     "breakdown": {
-      "adoption": 74.74440330260794,
+      "adoption": 74.74586278894284,
       "maintenance": 5,
       "activity": 5,
       "documentation": 75,
@@ -3343,13 +3343,13 @@
       "ecosystem": 58,
       "usefulness": 85
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "ali-vilab-vgen",
     "score": 48.1,
     "breakdown": {
-      "adoption": 72.47879313226277,
+      "adoption": 72.47052085530541,
       "maintenance": 15,
       "activity": 10,
       "documentation": 45,
@@ -3357,13 +3357,13 @@
       "ecosystem": 56,
       "usefulness": 75
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "huggingface-fineweb-2",
-    "score": 47.7,
+    "score": 47.8,
     "breakdown": {
-      "adoption": 56.58999040745394,
+      "adoption": 56.613636230978265,
       "maintenance": 40,
       "activity": 10,
       "documentation": 45,
@@ -3371,13 +3371,13 @@
       "ecosystem": 72,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "lllyasviel-stable-diffusion-webui-forge",
     "score": 47.6,
     "breakdown": {
-      "adoption": 81.78685797215925,
+      "adoption": 81.80219009282168,
       "maintenance": 15,
       "activity": 10,
       "documentation": 45,
@@ -3385,13 +3385,13 @@
       "ecosystem": 56,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "eleutherai-the-pile",
     "score": 47.3,
     "breakdown": {
-      "adoption": 68.37576044207074,
+      "adoption": 68.37963922588794,
       "maintenance": 15,
       "activity": 10,
       "documentation": 45,
@@ -3399,13 +3399,13 @@
       "ecosystem": 64,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "antonosika-gpt-engineer",
     "score": 46.9,
     "breakdown": {
-      "adoption": 91.09785551579223,
+      "adoption": 91.09631376820002,
       "maintenance": 5,
       "activity": 5,
       "documentation": 45,
@@ -3413,13 +3413,13 @@
       "ecosystem": 56,
       "usefulness": 73
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "browserbase-mcp-server-browserbase",
     "score": 46.7,
     "breakdown": {
-      "adoption": 72.9702674687459,
+      "adoption": 72.96259667924781,
       "maintenance": 5,
       "activity": 5,
       "documentation": 75,
@@ -3427,13 +3427,13 @@
       "ecosystem": 58,
       "usefulness": 67
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "yl4579-styletts2",
     "score": 46.5,
     "breakdown": {
-      "adoption": 77.08047361199668,
+      "adoption": 77.08353226322834,
       "maintenance": 15,
       "activity": 10,
       "documentation": 45,
@@ -3441,7 +3441,7 @@
       "ecosystem": 56,
       "usefulness": 75
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "facebookresearch-moviegenbench",
@@ -3455,13 +3455,13 @@
       "ecosystem": 62,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "predibase-lorax",
     "score": 45.5,
     "breakdown": {
-      "adoption": 73.7513825060976,
+      "adoption": 73.74798160952935,
       "maintenance": 5,
       "activity": 5,
       "documentation": 75,
@@ -3469,13 +3469,13 @@
       "ecosystem": 54,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "voideditor-void",
     "score": 45.3,
     "breakdown": {
-      "adoption": 86.86754746588163,
+      "adoption": 86.86527700118955,
       "maintenance": 5,
       "activity": 5,
       "documentation": 45,
@@ -3483,13 +3483,13 @@
       "ecosystem": 56,
       "usefulness": 75
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "tensorflow-tensor2tensor",
     "score": 44.9,
     "breakdown": {
-      "adoption": 83.63625776626579,
+      "adoption": 83.63513931536966,
       "maintenance": 5,
       "activity": 5,
       "documentation": 45,
@@ -3497,13 +3497,13 @@
       "ecosystem": 56,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "instructlab-instructlab",
     "score": 44.8,
     "breakdown": {
-      "adoption": 67.28432516574586,
+      "adoption": 67.27973593186212,
       "maintenance": 5,
       "activity": 5,
       "documentation": 75,
@@ -3511,7 +3511,7 @@
       "ecosystem": 58,
       "usefulness": 78
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "vchitect-venhancer",
@@ -3525,13 +3525,13 @@
       "ecosystem": 56,
       "usefulness": 75
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "sourcegraph-cody-public-snapshot",
     "score": 42.2,
     "breakdown": {
-      "adoption": 73.69160895709696,
+      "adoption": 73.6881767034725,
       "maintenance": 5,
       "activity": 5,
       "documentation": 45,
@@ -3539,7 +3539,7 @@
       "ecosystem": 58,
       "usefulness": 60
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "abanteai-archive-old-cli-mentat",
@@ -3553,13 +3553,13 @@
       "ecosystem": 50,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "plachtaa-vall-e-x",
     "score": 41.3,
     "breakdown": {
-      "adoption": 78.46687972908838,
+      "adoption": 78.46605538018142,
       "maintenance": 5,
       "activity": 5,
       "documentation": 45,
@@ -3567,7 +3567,7 @@
       "ecosystem": 56,
       "usefulness": 75
     },
-    "computedAt": "2026-11-29T14:42:57.366Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   },
   {
     "id": "facebookresearch-chameleon",
@@ -3581,6 +3581,6 @@
       "ecosystem": 56,
       "usefulness": 68
     },
-    "computedAt": "2026-11-29T14:42:57.367Z"
+    "computedAt": "2026-12-06T14:50:29.659Z"
   }
 ]

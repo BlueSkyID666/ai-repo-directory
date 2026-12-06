@@ -1,0 +1,23 @@
+{
+  "id": "google-flax",
+  "fetchedAt": "2026-12-06T14:50:06.384Z",
+  "stars": 7372,
+  "forks": 861,
+  "watchers": 82,
+  "openIssues": 557,
+  "language": "Jupyter Notebook",
+  "license": "Apache-2.0",
+  "description": "Flax is a neural network library for JAX that is designed for flexibility.",
+  "homepage": "https://flax.readthedocs.io",
+  "topics": [
+    "jax"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-30T20:20:08Z",
+  "updatedAt": "2026-12-06T11:52:02Z",
+  "createdAt": "2020-01-10T09:48:37Z",
+  "latestRelease": "v0.12.12",
+  "latestReleaseAt": "2026-10-27T01:30:27Z",
+  "defaultBranch": "main"
+}

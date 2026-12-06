@@ -1,9 +1,9 @@
 {
   "id": "ggml-org-ggml",
-  "fetchedAt": "2026-11-29T14:42:37.005Z",
-  "stars": 16250,
-  "forks": 2105,
-  "watchers": 152,
+  "fetchedAt": "2026-12-06T14:50:06.030Z",
+  "stars": 16371,
+  "forks": 2053,
+  "watchers": 151,
   "openIssues": 391,
   "language": "C++",
   "license": "MIT",
@@ -14,10 +14,10 @@
   ],
   "archived": false,
   "disabled": false,
-  "pushedAt": "2026-11-26T07:26:39Z",
-  "updatedAt": "2026-11-29T08:56:31Z",
+  "pushedAt": "2026-12-04T06:55:00Z",
+  "updatedAt": "2026-12-06T14:47:09Z",
   "createdAt": "2022-09-18T17:07:19Z",
-  "latestRelease": "v1.1.1",
-  "latestReleaseAt": "2026-11-26T07:26:40Z",
+  "latestRelease": "v1.2.0",
+  "latestReleaseAt": "2026-12-04T06:55:01Z",
   "defaultBranch": "master"
 }

@@ -1,0 +1,29 @@
+{
+  "id": "triton-inference-server-server",
+  "fetchedAt": "2026-12-06T14:50:08.574Z",
+  "stars": 11184,
+  "forks": 1883,
+  "watchers": 145,
+  "openIssues": 902,
+  "language": "Python",
+  "license": "BSD-3-Clause",
+  "description": "The Triton Inference Server provides an optimized cloud and edge inferencing solution. ",
+  "homepage": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html",
+  "topics": [
+    "cloud",
+    "datacenter",
+    "deep-learning",
+    "edge",
+    "gpu",
+    "inference",
+    "machine-learning"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-05T05:06:00Z",
+  "updatedAt": "2026-12-06T03:08:34Z",
+  "createdAt": "2018-10-04T21:10:30Z",
+  "latestRelease": "v2.75.0",
+  "latestReleaseAt": "2026-11-17T21:06:27Z",
+  "defaultBranch": "main"
+}

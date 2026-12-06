@@ -1,0 +1,32 @@
+{
+  "id": "huggingface-peft",
+  "fetchedAt": "2026-12-06T14:50:23.906Z",
+  "stars": 21952,
+  "forks": 2709,
+  "watchers": 112,
+  "openIssues": 141,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.",
+  "homepage": "https://huggingface.co/docs/peft",
+  "topics": [
+    "adapter",
+    "diffusion",
+    "fine-tuning",
+    "llm",
+    "lora",
+    "parameter-efficient-learning",
+    "peft",
+    "python",
+    "pytorch",
+    "transformers"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-04T10:29:09Z",
+  "updatedAt": "2026-12-06T05:04:18Z",
+  "createdAt": "2022-11-25T03:51:09Z",
+  "latestRelease": "v0.22.0",
+  "latestReleaseAt": "2026-11-19T15:30:52Z",
+  "defaultBranch": "main"
+}

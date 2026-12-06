@@ -1,0 +1,21 @@
+{
+  "id": "cline-cline",
+  "fetchedAt": "2026-12-06T14:49:55.636Z",
+  "stars": 72096,
+  "forks": 8038,
+  "watchers": 290,
+  "openIssues": 1853,
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+  "homepage": "https://cline.bot",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-06T06:45:01Z",
+  "updatedAt": "2026-12-06T14:26:36Z",
+  "createdAt": "2024-07-06T07:28:10Z",
+  "latestRelease": "v4.1.28",
+  "latestReleaseAt": "2026-11-26T09:57:49Z",
+  "defaultBranch": "main"
+}

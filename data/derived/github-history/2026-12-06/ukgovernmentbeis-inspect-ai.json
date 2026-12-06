@@ -1,0 +1,21 @@
+{
+  "id": "ukgovernmentbeis-inspect-ai",
+  "fetchedAt": "2026-12-06T14:50:01.897Z",
+  "stars": 3436,
+  "forks": 1034,
+  "watchers": 24,
+  "openIssues": 604,
+  "language": "Python",
+  "license": "MIT",
+  "description": "Inspect: A framework for large language model evaluations",
+  "homepage": "https://inspect.aisi.org.uk/",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-06T00:49:33Z",
+  "updatedAt": "2026-12-06T13:58:54Z",
+  "createdAt": "2023-11-14T14:53:11Z",
+  "latestRelease": "0.3.295",
+  "latestReleaseAt": "2026-12-04T17:22:38Z",
+  "defaultBranch": "main"
+}

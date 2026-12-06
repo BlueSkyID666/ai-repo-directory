@@ -1,0 +1,28 @@
+{
+  "id": "567-labs-instructor",
+  "fetchedAt": "2026-12-06T14:50:05.120Z",
+  "stars": 14170,
+  "forks": 1444,
+  "watchers": 54,
+  "openIssues": 131,
+  "language": "Python",
+  "license": "MIT",
+  "description": "structured outputs for llms ",
+  "homepage": "https://python.useinstructor.com/",
+  "topics": [
+    "openai",
+    "openai-function-calli",
+    "openai-functions",
+    "pydantic-v2",
+    "python",
+    "validation"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-03T23:33:30Z",
+  "updatedAt": "2026-12-06T08:12:18Z",
+  "createdAt": "2023-06-14T10:42:23Z",
+  "latestRelease": "v1.18.0",
+  "latestReleaseAt": "2026-11-26T21:02:33Z",
+  "defaultBranch": "main"
+}

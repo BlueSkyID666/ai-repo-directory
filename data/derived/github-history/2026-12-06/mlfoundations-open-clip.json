@@ -1,0 +1,30 @@
+{
+  "id": "mlfoundations-open-clip",
+  "fetchedAt": "2026-12-06T14:50:17.893Z",
+  "stars": 14308,
+  "forks": 1356,
+  "watchers": 81,
+  "openIssues": 29,
+  "language": "Python",
+  "license": null,
+  "description": "An open source implementation of CLIP.",
+  "homepage": null,
+  "topics": [
+    "computer-vision",
+    "contrastive-loss",
+    "deep-learning",
+    "language-model",
+    "multi-modal-learning",
+    "pretrained-models",
+    "pytorch",
+    "zero-shot-classification"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-01T14:52:59Z",
+  "updatedAt": "2026-12-06T12:59:57Z",
+  "createdAt": "2021-07-28T23:24:39Z",
+  "latestRelease": "v4.2.2",
+  "latestReleaseAt": "2026-11-10T18:05:47Z",
+  "defaultBranch": "main"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "openrlhf-openrlhf",
+  "fetchedAt": "2026-12-06T14:50:24.964Z",
+  "stars": 10203,
+  "forks": 1075,
+  "watchers": 52,
+  "openIssues": 463,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "An Easy-to-use, Scalable and High-performance Agentic RL Framework based on Ray (PPO & DAPO & REINFORCE++ &  VLM & TIS & vLLM & Ray & Async  RL)",
+  "homepage": "https://openrlhf.readthedocs.io/",
+  "topics": [
+    "large-language-models",
+    "proximal-policy-optimization",
+    "raylib",
+    "reinforcement-learning",
+    "reinforcement-learning-from-human-feedback",
+    "transformers",
+    "visual-language-models",
+    "vllm"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-27T01:39:15Z",
+  "updatedAt": "2026-12-05T20:20:02Z",
+  "createdAt": "2023-07-30T02:20:13Z",
+  "latestRelease": "v0.12.0",
+  "latestReleaseAt": "2026-11-27T01:39:16Z",
+  "defaultBranch": "main"
+}

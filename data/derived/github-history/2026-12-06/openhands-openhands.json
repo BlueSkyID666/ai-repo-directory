@@ -1,0 +1,31 @@
+{
+  "id": "openhands-openhands",
+  "fetchedAt": "2026-12-06T14:49:56.193Z",
+  "stars": 94998,
+  "forks": 12759,
+  "watchers": 503,
+  "openIssues": 1324,
+  "language": "TypeScript",
+  "license": "MIT",
+  "description": "🙌 OpenHands: AI-Driven Development",
+  "homepage": "https://openhands.dev",
+  "topics": [
+    "agent",
+    "artificial-intelligence",
+    "chatgpt",
+    "claude-ai",
+    "cli",
+    "developer-tools",
+    "gpt",
+    "llm",
+    "openai"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-06T12:22:13Z",
+  "updatedAt": "2026-12-06T14:42:40Z",
+  "createdAt": "2024-03-13T03:33:31Z",
+  "latestRelease": "v1.49.0",
+  "latestReleaseAt": "2026-12-05T02:16:40Z",
+  "defaultBranch": "main"
+}

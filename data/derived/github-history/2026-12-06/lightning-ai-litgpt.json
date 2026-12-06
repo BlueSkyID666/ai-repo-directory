@@ -1,0 +1,29 @@
+{
+  "id": "lightning-ai-litgpt",
+  "fetchedAt": "2026-12-06T14:50:23.971Z",
+  "stars": 13775,
+  "forks": 1564,
+  "watchers": 115,
+  "openIssues": 387,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.",
+  "homepage": "https://lightning.ai",
+  "topics": [
+    "ai",
+    "artificial-intelligence",
+    "deep-learning",
+    "large-language-models",
+    "llm",
+    "llm-inference",
+    "llms"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-03T10:16:21Z",
+  "updatedAt": "2026-12-05T11:20:14Z",
+  "createdAt": "2023-05-04T17:46:11Z",
+  "latestRelease": "v0.5.14",
+  "latestReleaseAt": "2026-11-10T20:07:37Z",
+  "defaultBranch": "main"
+}

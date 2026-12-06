@@ -1,0 +1,28 @@
+{
+  "id": "modelcontextprotocol-inspector",
+  "fetchedAt": "2026-12-06T14:50:15.668Z",
+  "stars": 11435,
+  "forks": 1601,
+  "watchers": 71,
+  "openIssues": 42,
+  "language": "TypeScript",
+  "license": null,
+  "description": "Deterministic testing tools for MCP servers",
+  "homepage": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector",
+  "topics": [
+    "cli",
+    "debug",
+    "mcp",
+    "tool",
+    "tui",
+    "web"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-05T03:12:15Z",
+  "updatedAt": "2026-12-06T14:41:46Z",
+  "createdAt": "2024-10-03T21:47:42Z",
+  "latestRelease": "2.18.0",
+  "latestReleaseAt": "2026-12-05T03:12:16Z",
+  "defaultBranch": "main"
+}

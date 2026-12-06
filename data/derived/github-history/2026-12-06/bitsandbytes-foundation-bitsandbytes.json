@@ -1,0 +1,27 @@
+{
+  "id": "bitsandbytes-foundation-bitsandbytes",
+  "fetchedAt": "2026-12-06T14:50:22.995Z",
+  "stars": 8564,
+  "forks": 963,
+  "watchers": 50,
+  "openIssues": 128,
+  "language": "Python",
+  "license": "MIT",
+  "description": "Accessible large language models via k-bit quantization for PyTorch.",
+  "homepage": "https://huggingface.co/docs/bitsandbytes/main/en/index",
+  "topics": [
+    "llm",
+    "machine-learning",
+    "pytorch",
+    "qlora",
+    "quantization"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-03T22:18:42Z",
+  "updatedAt": "2026-12-06T11:50:34Z",
+  "createdAt": "2021-06-04T00:10:34Z",
+  "latestRelease": "0.50.2",
+  "latestReleaseAt": "2026-08-27T00:13:56Z",
+  "defaultBranch": "main"
+}

@@ -1,7 +1,7 @@
 {
   "id": "opengvlab-internvl",
-  "fetchedAt": "2026-11-29T14:42:47.275Z",
-  "stars": 10173,
+  "fetchedAt": "2026-12-06T14:50:18.412Z",
+  "stars": 10177,
   "forks": 794,
   "watchers": 65,
   "openIssues": 319,
@@ -26,7 +26,7 @@
   "archived": false,
   "disabled": false,
   "pushedAt": "2025-09-22T01:36:48Z",
-  "updatedAt": "2026-11-29T07:34:16Z",
+  "updatedAt": "2026-12-06T09:54:30Z",
   "createdAt": "2023-11-22T08:08:08Z",
   "latestRelease": "v1.5.0",
   "latestReleaseAt": "2024-05-08T16:04:27Z",

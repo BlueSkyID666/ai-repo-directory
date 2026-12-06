@@ -1,0 +1,24 @@
+{
+  "id": "axolotl-ai-cloud-axolotl",
+  "fetchedAt": "2026-12-06T14:50:22.670Z",
+  "stars": 12778,
+  "forks": 1490,
+  "watchers": 54,
+  "openIssues": 257,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "Go ahead and axolotl questions",
+  "homepage": "https://docs.axolotl.ai",
+  "topics": [
+    "fine-tuning",
+    "llm"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-05T06:53:58Z",
+  "updatedAt": "2026-12-06T14:35:41Z",
+  "createdAt": "2023-04-14T04:25:47Z",
+  "latestRelease": "v0.21.1",
+  "latestReleaseAt": "2026-10-27T09:57:05Z",
+  "defaultBranch": "main"
+}

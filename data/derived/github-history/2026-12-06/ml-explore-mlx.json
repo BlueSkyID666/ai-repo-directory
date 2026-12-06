@@ -1,0 +1,23 @@
+{
+  "id": "ml-explore-mlx",
+  "fetchedAt": "2026-12-06T14:50:10.255Z",
+  "stars": 29395,
+  "forks": 2520,
+  "watchers": 211,
+  "openIssues": 97,
+  "language": "C++",
+  "license": "MIT",
+  "description": "MLX: An array framework for Apple silicon",
+  "homepage": "https://ml-explore.github.io/mlx/",
+  "topics": [
+    "mlx"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-06T10:32:00Z",
+  "updatedAt": "2026-12-06T13:39:48Z",
+  "createdAt": "2023-11-28T23:33:45Z",
+  "latestRelease": "v0.32.5",
+  "latestReleaseAt": "2026-11-25T07:24:28Z",
+  "defaultBranch": "main"
+}

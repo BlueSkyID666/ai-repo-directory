@@ -1,0 +1,27 @@
+{
+  "id": "langchain-ai-langchain-mcp-adapters",
+  "fetchedAt": "2026-12-06T14:50:14.851Z",
+  "stars": 3636,
+  "forks": 502,
+  "watchers": 21,
+  "openIssues": 0,
+  "language": "Python",
+  "license": "MIT",
+  "description": "LangChain 🔌 MCP",
+  "homepage": "https://docs.langchain.com/oss/python/langchain/mcp",
+  "topics": [
+    "langchain",
+    "langgraph",
+    "mcp",
+    "python",
+    "tools"
+  ],
+  "archived": true,
+  "disabled": false,
+  "pushedAt": "2026-09-16T03:16:07Z",
+  "updatedAt": "2026-12-02T08:25:21Z",
+  "createdAt": "2025-02-07T23:08:03Z",
+  "latestRelease": "langchain-mcp-adapters==0.3.2",
+  "latestReleaseAt": "2026-08-06T06:15:24Z",
+  "defaultBranch": "main"
+}

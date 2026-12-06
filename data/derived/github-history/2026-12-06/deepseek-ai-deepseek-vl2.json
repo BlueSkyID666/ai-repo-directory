@@ -1,0 +1,21 @@
+{
+  "id": "deepseek-ai-deepseek-vl2",
+  "fetchedAt": "2026-12-06T14:50:16.970Z",
+  "stars": 5421,
+  "forks": 1810,
+  "watchers": 82,
+  "openIssues": 123,
+  "language": "Python",
+  "license": "MIT",
+  "description": "DeepSeek-VL2: Mixture-of-Experts Vision-Language Models for Advanced Multimodal Understanding",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2025-02-26T05:03:42Z",
+  "updatedAt": "2026-12-06T03:40:30Z",
+  "createdAt": "2024-12-13T04:55:41Z",
+  "latestRelease": null,
+  "latestReleaseAt": null,
+  "defaultBranch": "main"
+}

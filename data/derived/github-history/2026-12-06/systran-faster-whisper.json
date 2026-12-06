@@ -1,0 +1,30 @@
+{
+  "id": "systran-faster-whisper",
+  "fetchedAt": "2026-12-06T14:49:54.578Z",
+  "stars": 27280,
+  "forks": 2348,
+  "watchers": 165,
+  "openIssues": 33,
+  "language": "Python",
+  "license": "MIT",
+  "description": "Faster Whisper transcription with CTranslate2",
+  "homepage": null,
+  "topics": [
+    "deep-learning",
+    "inference",
+    "openai",
+    "quantization",
+    "speech-recognition",
+    "speech-to-text",
+    "transformer",
+    "whisper"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-25T18:03:50Z",
+  "updatedAt": "2026-12-06T14:14:20Z",
+  "createdAt": "2023-02-11T09:17:27Z",
+  "latestRelease": "v1.2.1",
+  "latestReleaseAt": "2025-10-31T11:34:00Z",
+  "defaultBranch": "master"
+}

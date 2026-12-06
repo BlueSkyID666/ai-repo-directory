@@ -1,0 +1,21 @@
+{
+  "id": "dao-ailab-flash-attention",
+  "fetchedAt": "2026-12-06T14:50:23.055Z",
+  "stars": 25386,
+  "forks": 3290,
+  "watchers": 144,
+  "openIssues": 1457,
+  "language": "Python",
+  "license": "BSD-3-Clause",
+  "description": "Fast and memory-efficient exact attention",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-04T22:48:41Z",
+  "updatedAt": "2026-12-06T08:15:21Z",
+  "createdAt": "2022-05-19T21:22:06Z",
+  "latestRelease": "v2.8.3.post2",
+  "latestReleaseAt": "2026-10-13T05:41:17Z",
+  "defaultBranch": "main"
+}

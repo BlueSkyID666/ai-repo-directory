@@ -1,0 +1,28 @@
+{
+  "id": "comfy-org-comfyui",
+  "fetchedAt": "2026-12-06T14:50:02.804Z",
+  "stars": 150205,
+  "forks": 17988,
+  "watchers": 875,
+  "openIssues": 5770,
+  "language": "Python",
+  "license": "GPL-3.0",
+  "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+  "homepage": "https://www.comfy.org/",
+  "topics": [
+    "ai",
+    "comfy",
+    "comfyui",
+    "python",
+    "pytorch",
+    "stable-diffusion"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-06T13:12:50Z",
+  "updatedAt": "2026-12-06T14:42:28Z",
+  "createdAt": "2023-01-17T03:15:56Z",
+  "latestRelease": "v0.47.0",
+  "latestReleaseAt": "2026-12-02T04:46:26Z",
+  "defaultBranch": "master"
+}

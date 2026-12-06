@@ -1,0 +1,21 @@
+{
+  "id": "microsoft-bitnet",
+  "fetchedAt": "2026-12-06T14:50:10.210Z",
+  "stars": 42715,
+  "forks": 4043,
+  "watchers": 377,
+  "openIssues": 387,
+  "language": "C++",
+  "license": "MIT",
+  "description": "Official inference framework for 1-bit LLMs",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-07-27T05:52:06Z",
+  "updatedAt": "2026-12-06T14:46:34Z",
+  "createdAt": "2024-08-05T09:07:38Z",
+  "latestRelease": null,
+  "latestReleaseAt": null,
+  "defaultBranch": "main"
+}

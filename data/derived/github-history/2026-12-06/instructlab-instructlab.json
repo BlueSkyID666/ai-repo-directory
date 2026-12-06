@@ -1,0 +1,21 @@
+{
+  "id": "instructlab-instructlab",
+  "fetchedAt": "2026-12-06T14:49:58.779Z",
+  "stars": 1418,
+  "forks": 454,
+  "watchers": 4,
+  "openIssues": 8,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "InstructLab Core package.  Use this to chat with a model and execute the InstructLab workflow to train a model using custom taxonomy data.",
+  "homepage": "https://instructlab.ai",
+  "topics": [],
+  "archived": true,
+  "disabled": false,
+  "pushedAt": "2026-03-30T22:38:31Z",
+  "updatedAt": "2026-12-05T01:01:52Z",
+  "createdAt": "2024-02-21T22:59:01Z",
+  "latestRelease": "v0.26.1",
+  "latestReleaseAt": "2025-05-05T18:12:19Z",
+  "defaultBranch": "main"
+}

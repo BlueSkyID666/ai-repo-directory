@@ -1,0 +1,28 @@
+{
+  "id": "open-telemetry-opentelemetry-collector",
+  "fetchedAt": "2026-12-06T14:50:07.729Z",
+  "stars": 7834,
+  "forks": 2392,
+  "watchers": 93,
+  "openIssues": 709,
+  "language": "Go",
+  "license": "Apache-2.0",
+  "description": "OpenTelemetry Collector",
+  "homepage": "https://opentelemetry.io",
+  "topics": [
+    "metrics",
+    "monitoring",
+    "observability",
+    "open-telemetry",
+    "opentelemetry",
+    "telemetry"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-04T22:32:26Z",
+  "updatedAt": "2026-12-06T11:03:12Z",
+  "createdAt": "2019-05-09T19:42:55Z",
+  "latestRelease": "v0.166.0",
+  "latestReleaseAt": "2026-11-23T22:26:33Z",
+  "defaultBranch": "main"
+}

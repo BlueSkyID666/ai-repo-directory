@@ -1,0 +1,29 @@
+{
+  "id": "google-gemini-gemini-cli",
+  "fetchedAt": "2026-12-06T14:49:55.869Z",
+  "stars": 109687,
+  "forks": 15094,
+  "watchers": 579,
+  "openIssues": 806,
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+  "homepage": "https://geminicli.com",
+  "topics": [
+    "ai",
+    "ai-agents",
+    "cli",
+    "gemini",
+    "gemini-api",
+    "mcp-client",
+    "mcp-server"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-06T01:17:42Z",
+  "updatedAt": "2026-12-06T14:07:06Z",
+  "createdAt": "2025-04-17T17:04:31Z",
+  "latestRelease": "v0.72.0",
+  "latestReleaseAt": "2026-12-02T05:40:47Z",
+  "defaultBranch": "main"
+}

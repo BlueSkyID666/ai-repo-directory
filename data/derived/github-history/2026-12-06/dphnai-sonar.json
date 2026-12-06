@@ -1,0 +1,32 @@
+{
+  "id": "dphnai-sonar",
+  "fetchedAt": "2026-12-06T14:50:09.272Z",
+  "stars": 1918,
+  "forks": 213,
+  "watchers": 27,
+  "openIssues": 53,
+  "language": "Python",
+  "license": "AGPL-3.0",
+  "description": "Large-scale LLM inference engine",
+  "homepage": "https://sonar.dphn.ai",
+  "topics": [
+    "api-rest",
+    "cuda",
+    "inference-engine",
+    "inferentia",
+    "intel",
+    "lora",
+    "machine-learning",
+    "rocm",
+    "speculative-decoding",
+    "tpu"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-04T07:58:24Z",
+  "updatedAt": "2026-12-05T18:23:48Z",
+  "createdAt": "2023-06-23T02:34:29Z",
+  "latestRelease": "v0.26.0",
+  "latestReleaseAt": "2026-11-17T13:01:58Z",
+  "defaultBranch": "main"
+}

@@ -1,7 +1,7 @@
 {
   "id": "llava-vl-llava-next",
-  "fetchedAt": "2026-11-29T14:42:46.480Z",
-  "stars": 4739,
+  "fetchedAt": "2026-12-06T14:50:17.444Z",
+  "stars": 4737,
   "forks": 471,
   "watchers": 32,
   "openIssues": 357,
@@ -13,7 +13,7 @@
   "archived": false,
   "disabled": false,
   "pushedAt": "2026-06-15T06:32:49Z",
-  "updatedAt": "2026-11-28T08:51:42Z",
+  "updatedAt": "2026-12-02T19:03:09Z",
   "createdAt": "2024-03-08T12:54:09Z",
   "latestRelease": null,
   "latestReleaseAt": null,

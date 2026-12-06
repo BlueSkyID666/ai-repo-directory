@@ -1,0 +1,30 @@
+{
+  "id": "lancedb-lancedb",
+  "fetchedAt": "2026-12-06T14:50:25.735Z",
+  "stars": 12048,
+  "forks": 1220,
+  "watchers": 54,
+  "openIssues": 556,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "description": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
+  "homepage": "https://lancedb.com/docs",
+  "topics": [
+    "approximate-nearest-neighbor-search",
+    "image-search",
+    "nearest-neighbor-search",
+    "recommender-system",
+    "search-engine",
+    "semantic-search",
+    "similarity-search",
+    "vector-database"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-06T14:13:01Z",
+  "updatedAt": "2026-12-06T05:58:08Z",
+  "createdAt": "2023-02-28T01:15:17Z",
+  "latestRelease": "v0.42.1",
+  "latestReleaseAt": "2026-11-30T21:58:09Z",
+  "defaultBranch": "main"
+}

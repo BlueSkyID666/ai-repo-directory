@@ -1,7 +1,7 @@
 {
   "id": "allenai-dolma",
-  "fetchedAt": "2026-11-29T14:42:29.380Z",
-  "stars": 1569,
+  "fetchedAt": "2026-12-06T14:49:57.669Z",
+  "stars": 1570,
   "forks": 209,
   "watchers": 23,
   "openIssues": 32,
@@ -19,7 +19,7 @@
   "archived": false,
   "disabled": false,
   "pushedAt": "2026-08-24T23:21:57Z",
-  "updatedAt": "2026-11-27T15:47:34Z",
+  "updatedAt": "2026-12-06T04:39:01Z",
   "createdAt": "2023-06-20T20:37:39Z",
   "latestRelease": "v1.2.1",
   "latestReleaseAt": "2025-07-07T15:47:20Z",
