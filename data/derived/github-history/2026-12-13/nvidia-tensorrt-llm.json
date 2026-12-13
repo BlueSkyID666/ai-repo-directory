@@ -1,0 +1,27 @@
+{
+  "id": "nvidia-tensorrt-llm",
+  "fetchedAt": "2026-12-13T20:33:23.646Z",
+  "stars": 15259,
+  "forks": 3026,
+  "watchers": 120,
+  "openIssues": 2135,
+  "language": "Python",
+  "license": null,
+  "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
+  "homepage": "https://nvidia.github.io/TensorRT-LLM",
+  "topics": [
+    "blackwell",
+    "cuda",
+    "llm-serving",
+    "moe",
+    "pytorch"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-13T20:14:38Z",
+  "updatedAt": "2026-12-13T17:17:40Z",
+  "createdAt": "2023-08-16T17:14:27Z",
+  "latestRelease": "v1.3.0",
+  "latestReleaseAt": "2026-11-20T02:45:00Z",
+  "defaultBranch": "main"
+}

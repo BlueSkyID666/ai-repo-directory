@@ -1,0 +1,29 @@
+{
+  "id": "pydantic-pydantic-ai",
+  "fetchedAt": "2026-12-13T20:33:05.869Z",
+  "stars": 21680,
+  "forks": 3456,
+  "watchers": 117,
+  "openIssues": 2927,
+  "language": "Python",
+  "license": "MIT",
+  "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+  "homepage": "https://pydantic.dev/pydantic-ai",
+  "topics": [
+    "agent-framework",
+    "genai",
+    "harness",
+    "harness-engineering",
+    "llm",
+    "pydantic",
+    "python"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-13T17:32:14Z",
+  "updatedAt": "2026-12-13T20:23:50Z",
+  "createdAt": "2024-06-21T15:55:04Z",
+  "latestRelease": "v2.81.0",
+  "latestReleaseAt": "2026-12-11T18:51:02Z",
+  "defaultBranch": "main"
+}

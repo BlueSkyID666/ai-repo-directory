@@ -1,0 +1,21 @@
+{
+  "id": "huggingface-trl",
+  "fetchedAt": "2026-12-13T20:33:36.533Z",
+  "stars": 19994,
+  "forks": 3204,
+  "watchers": 106,
+  "openIssues": 306,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "Train transformer language models with reinforcement learning.",
+  "homepage": "http://hf.co/docs/trl",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-13T07:12:08Z",
+  "updatedAt": "2026-12-13T18:44:31Z",
+  "createdAt": "2020-03-27T10:54:55Z",
+  "latestRelease": "v1.20.0",
+  "latestReleaseAt": "2026-12-09T12:41:21Z",
+  "defaultBranch": "main"
+}

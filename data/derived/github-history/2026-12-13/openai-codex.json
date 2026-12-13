@@ -1,0 +1,21 @@
+{
+  "id": "openai-codex",
+  "fetchedAt": "2026-12-13T20:33:10.045Z",
+  "stars": 138252,
+  "forks": 21880,
+  "watchers": 670,
+  "openIssues": 30681,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "description": "Lightweight coding agent that runs in your terminal",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-13T19:28:18Z",
+  "updatedAt": "2026-12-13T20:28:37Z",
+  "createdAt": "2025-04-13T05:37:54Z",
+  "latestRelease": "rust-v0.177.4",
+  "latestReleaseAt": "2026-12-12T21:59:07Z",
+  "defaultBranch": "main"
+}

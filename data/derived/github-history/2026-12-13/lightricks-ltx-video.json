@@ -1,0 +1,28 @@
+{
+  "id": "lightricks-ltx-video",
+  "fetchedAt": "2026-12-13T20:33:40.336Z",
+  "stars": 11688,
+  "forks": 1294,
+  "watchers": 118,
+  "openIssues": 111,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "Official repository for LTX-Video",
+  "homepage": "https://ltx.io/model",
+  "topics": [
+    "diffusion-models",
+    "dit",
+    "image-to-video",
+    "image-to-video-generation",
+    "text-to-video",
+    "text-to-video-generation"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-02T19:25:43Z",
+  "updatedAt": "2026-12-13T20:16:21Z",
+  "createdAt": "2024-11-20T20:06:28Z",
+  "latestRelease": null,
+  "latestReleaseAt": null,
+  "defaultBranch": "main"
+}

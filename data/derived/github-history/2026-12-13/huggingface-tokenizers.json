@@ -1,0 +1,29 @@
+{
+  "id": "huggingface-tokenizers",
+  "fetchedAt": "2026-12-13T20:33:19.868Z",
+  "stars": 11467,
+  "forks": 1316,
+  "watchers": 121,
+  "openIssues": 223,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "description": "💥 Fast State-of-the-Art Tokenizers optimized for Research and Production",
+  "homepage": "https://huggingface.co/docs/tokenizers",
+  "topics": [
+    "bert",
+    "gpt",
+    "language-model",
+    "natural-language-processing",
+    "natural-language-understanding",
+    "nlp",
+    "transformers"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-13T16:58:16Z",
+  "updatedAt": "2026-12-13T19:34:53Z",
+  "createdAt": "2019-11-01T17:52:20Z",
+  "latestRelease": "v0.23.3",
+  "latestReleaseAt": "2026-10-09T10:20:12Z",
+  "defaultBranch": "main"
+}

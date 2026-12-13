@@ -1,0 +1,21 @@
+{
+  "id": "swivid-f5-tts",
+  "fetchedAt": "2026-12-13T20:33:08.167Z",
+  "stars": 15749,
+  "forks": 2313,
+  "watchers": 133,
+  "openIssues": 73,
+  "language": "Python",
+  "license": "MIT",
+  "description": "Official code for \"F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching\"",
+  "homepage": "https://arxiv.org/abs/2410.06885",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-08T07:35:00Z",
+  "updatedAt": "2026-12-13T18:14:26Z",
+  "createdAt": "2024-10-08T13:36:55Z",
+  "latestRelease": "1.2.0",
+  "latestReleaseAt": "2026-11-26T18:06:50Z",
+  "defaultBranch": "main"
+}

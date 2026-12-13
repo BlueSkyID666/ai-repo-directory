@@ -1,0 +1,24 @@
+{
+  "id": "wan-video-wan2-1",
+  "fetchedAt": "2026-12-13T20:33:41.016Z",
+  "stars": 17631,
+  "forks": 4249,
+  "watchers": 166,
+  "openIssues": 403,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+  "homepage": "https://wan.video",
+  "topics": [
+    "aigc",
+    "videogeneration"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-03-05T09:38:07Z",
+  "updatedAt": "2026-12-13T19:26:44Z",
+  "createdAt": "2025-02-25T11:49:33Z",
+  "latestRelease": null,
+  "latestReleaseAt": null,
+  "defaultBranch": "main"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "upstash-context7",
+  "fetchedAt": "2026-12-13T20:33:29.363Z",
+  "stars": 66356,
+  "forks": 3357,
+  "watchers": 173,
+  "openIssues": 111,
+  "language": "TypeScript",
+  "license": "MIT",
+  "description": "Context7 Platform -- Up-to-date docs for AI agents",
+  "homepage": "https://context7.com",
+  "topics": [
+    "llm",
+    "mcp",
+    "mcp-server",
+    "vibe-coding"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-12T21:45:52Z",
+  "updatedAt": "2026-12-13T20:29:10Z",
+  "createdAt": "2025-03-26T23:40:39Z",
+  "latestRelease": "@upstash/context7-mcp@4.9.9",
+  "latestReleaseAt": "2026-12-10T14:54:10Z",
+  "defaultBranch": "master"
+}

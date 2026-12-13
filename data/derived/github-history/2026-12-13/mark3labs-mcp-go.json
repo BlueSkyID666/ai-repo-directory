@@ -1,0 +1,21 @@
+{
+  "id": "mark3labs-mcp-go",
+  "fetchedAt": "2026-12-13T20:33:27.842Z",
+  "stars": 9290,
+  "forks": 984,
+  "watchers": 49,
+  "openIssues": 72,
+  "language": "Go",
+  "license": "MIT",
+  "description": "A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.",
+  "homepage": "http://mcp-go.dev/",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-11T13:30:44Z",
+  "updatedAt": "2026-12-13T15:19:24Z",
+  "createdAt": "2024-11-27T12:38:33Z",
+  "latestRelease": "v1.9.0",
+  "latestReleaseAt": "2026-12-11T13:30:53Z",
+  "defaultBranch": "main"
+}

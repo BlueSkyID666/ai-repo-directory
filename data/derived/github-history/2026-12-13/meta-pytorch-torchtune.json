@@ -1,0 +1,21 @@
+{
+  "id": "meta-pytorch-torchtune",
+  "fetchedAt": "2026-12-13T20:33:36.791Z",
+  "stars": 5834,
+  "forks": 779,
+  "watchers": 40,
+  "openIssues": 481,
+  "language": "Python",
+  "license": "BSD-3-Clause",
+  "description": "PyTorch native post-training library",
+  "homepage": "https://pytorch.org/torchtune/main/",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-19T19:07:55Z",
+  "updatedAt": "2026-12-13T17:18:19Z",
+  "createdAt": "2023-10-20T21:10:49Z",
+  "latestRelease": "v0.6.1",
+  "latestReleaseAt": "2025-04-07T19:01:38Z",
+  "defaultBranch": "main"
+}

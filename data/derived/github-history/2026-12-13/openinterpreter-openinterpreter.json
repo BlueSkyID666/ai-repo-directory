@@ -1,0 +1,29 @@
+{
+  "id": "openinterpreter-openinterpreter",
+  "fetchedAt": "2026-12-13T20:33:10.233Z",
+  "stars": 69068,
+  "forks": 5951,
+  "watchers": 447,
+  "openIssues": 38,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
+  "homepage": "http://openinterpreter.com/",
+  "topics": [
+    "acp",
+    "coding-agent",
+    "deepseek",
+    "kimi",
+    "python",
+    "qwen",
+    "rust"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-13T20:05:25Z",
+  "updatedAt": "2026-12-13T18:10:29Z",
+  "createdAt": "2023-07-14T07:10:44Z",
+  "latestRelease": "rust-v0.0.71",
+  "latestReleaseAt": "2026-12-07T10:20:25Z",
+  "defaultBranch": "main"
+}

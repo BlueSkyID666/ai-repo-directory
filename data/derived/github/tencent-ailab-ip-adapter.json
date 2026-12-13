@@ -1,7 +1,7 @@
 {
   "id": "tencent-ailab-ip-adapter",
-  "fetchedAt": "2026-12-06T14:50:04.560Z",
-  "stars": 6729,
+  "fetchedAt": "2026-12-13T20:33:18.018Z",
+  "stars": 6732,
   "forks": 434,
   "watchers": 57,
   "openIssues": 301,
@@ -13,7 +13,7 @@
   "archived": false,
   "disabled": false,
   "pushedAt": "2024-06-28T02:47:03Z",
-  "updatedAt": "2026-12-06T07:43:05Z",
+  "updatedAt": "2026-12-13T07:01:27Z",
   "createdAt": "2023-08-16T03:35:16Z",
   "latestRelease": null,
   "latestReleaseAt": null,

@@ -1,6 +1,6 @@
 {
   "id": "determined-ai-determined",
-  "fetchedAt": "2026-12-06T14:50:05.598Z",
+  "fetchedAt": "2026-12-13T20:33:18.971Z",
   "stars": 3245,
   "forks": 375,
   "watchers": 74,
@@ -28,7 +28,7 @@
   "archived": false,
   "disabled": false,
   "pushedAt": "2025-03-20T19:09:46Z",
-  "updatedAt": "2026-12-05T01:09:34Z",
+  "updatedAt": "2026-12-13T11:03:12Z",
   "createdAt": "2020-04-07T16:12:29Z",
   "latestRelease": "v0.38.1",
   "latestReleaseAt": "2025-03-19T23:12:44Z",

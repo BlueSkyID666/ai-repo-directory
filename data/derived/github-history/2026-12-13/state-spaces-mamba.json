@@ -1,0 +1,21 @@
+{
+  "id": "state-spaces-mamba",
+  "fetchedAt": "2026-12-13T20:33:34.701Z",
+  "stars": 19048,
+  "forks": 1854,
+  "watchers": 121,
+  "openIssues": 653,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "Mamba SSM architecture",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-08T16:52:49Z",
+  "updatedAt": "2026-12-13T13:01:32Z",
+  "createdAt": "2023-12-01T01:17:39Z",
+  "latestRelease": "v2.3.2.post1",
+  "latestReleaseAt": "2026-05-09T11:45:59Z",
+  "defaultBranch": "main"
+}

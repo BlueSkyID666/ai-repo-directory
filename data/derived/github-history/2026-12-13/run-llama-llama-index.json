@@ -1,0 +1,32 @@
+{
+  "id": "run-llama-llama-index",
+  "fetchedAt": "2026-12-13T20:33:33.151Z",
+  "stars": 53251,
+  "forks": 8800,
+  "watchers": 298,
+  "openIssues": 1808,
+  "language": "Python",
+  "license": "MIT",
+  "description": "LlamaIndex is the document processing platform for AI",
+  "homepage": "https://developers.llamaindex.ai",
+  "topics": [
+    "agents",
+    "application",
+    "data",
+    "fine-tuning",
+    "framework",
+    "llamaindex",
+    "llm",
+    "multi-agents",
+    "rag",
+    "vector-database"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-12T12:27:39Z",
+  "updatedAt": "2026-12-13T20:24:07Z",
+  "createdAt": "2022-11-02T04:24:54Z",
+  "latestRelease": "v0.14.26",
+  "latestReleaseAt": "2026-11-13T22:38:15Z",
+  "defaultBranch": "main"
+}

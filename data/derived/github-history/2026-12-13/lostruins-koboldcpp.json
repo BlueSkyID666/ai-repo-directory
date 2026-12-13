@@ -1,0 +1,32 @@
+{
+  "id": "lostruins-koboldcpp",
+  "fetchedAt": "2026-12-13T20:33:25.415Z",
+  "stars": 12533,
+  "forks": 842,
+  "watchers": 109,
+  "openIssues": 562,
+  "language": "C++",
+  "license": "AGPL-3.0",
+  "description": "KoboldCpp - Run GGUF AI models locally with a KoboldAI UI. One File. Zero Install.",
+  "homepage": "https://koboldcpp.net",
+  "topics": [
+    "gemma",
+    "ggml",
+    "gguf",
+    "koboldai",
+    "koboldcpp",
+    "language-model",
+    "llama",
+    "llamacpp",
+    "llm",
+    "mistral"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-13T15:42:38Z",
+  "updatedAt": "2026-12-13T18:23:22Z",
+  "createdAt": "2023-03-16T02:07:02Z",
+  "latestRelease": "v1.126.2",
+  "latestReleaseAt": "2026-12-04T16:14:02Z",
+  "defaultBranch": "concedo"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "huggingface-accelerate",
+  "fetchedAt": "2026-12-13T20:33:36.082Z",
+  "stars": 9977,
+  "forks": 1638,
+  "watchers": 93,
+  "openIssues": 42,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "🚀 A simple way to launch, train, and use PyTorch models on almost any device and distributed configuration, automatic mixed precision (including fp8), and easy-to-configure FSDP and DeepSpeed support",
+  "homepage": "https://huggingface.co/docs/accelerate",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-11-30T07:54:21Z",
+  "updatedAt": "2026-12-13T17:17:59Z",
+  "createdAt": "2020-10-30T13:27:12Z",
+  "latestRelease": "v1.16.0",
+  "latestReleaseAt": "2026-11-16T21:01:44Z",
+  "defaultBranch": "main"
+}

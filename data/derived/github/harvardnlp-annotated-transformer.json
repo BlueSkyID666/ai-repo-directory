@@ -1,7 +1,7 @@
 {
   "id": "harvardnlp-annotated-transformer",
-  "fetchedAt": "2026-12-06T14:50:21.540Z",
-  "stars": 7625,
+  "fetchedAt": "2026-12-13T20:33:34.160Z",
+  "stars": 7629,
   "forks": 1585,
   "watchers": 68,
   "openIssues": 36,
@@ -17,7 +17,7 @@
   "archived": false,
   "disabled": false,
   "pushedAt": "2024-04-07T09:58:46Z",
-  "updatedAt": "2026-12-05T20:23:25Z",
+  "updatedAt": "2026-12-13T08:01:45Z",
   "createdAt": "2018-03-21T16:23:15Z",
   "latestRelease": null,
   "latestReleaseAt": null,

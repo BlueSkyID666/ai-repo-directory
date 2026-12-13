@@ -1,0 +1,33 @@
+{
+  "id": "internlm-lmdeploy",
+  "fetchedAt": "2026-12-13T20:33:23.173Z",
+  "stars": 8176,
+  "forks": 812,
+  "watchers": 54,
+  "openIssues": 746,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "description": "LMDeploy is a toolkit for compressing, deploying, and serving LLMs.",
+  "homepage": "https://lmdeploy.readthedocs.io/en/latest",
+  "topics": [
+    "codellama",
+    "cuda-kernels",
+    "deepspeed",
+    "fastertransformer",
+    "internlm",
+    "llama",
+    "llama2",
+    "llama3",
+    "llm",
+    "llm-inference",
+    "turbomind"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-11T06:59:04Z",
+  "updatedAt": "2026-12-12T03:36:05Z",
+  "createdAt": "2023-06-15T12:38:06Z",
+  "latestRelease": "v0.18.0",
+  "latestReleaseAt": "2026-09-28T07:04:58Z",
+  "defaultBranch": "main"
+}

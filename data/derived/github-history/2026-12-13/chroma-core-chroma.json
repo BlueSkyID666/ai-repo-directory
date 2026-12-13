@@ -1,0 +1,28 @@
+{
+  "id": "chroma-core-chroma",
+  "fetchedAt": "2026-12-13T20:33:37.961Z",
+  "stars": 29874,
+  "forks": 2669,
+  "watchers": 134,
+  "openIssues": 1046,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "description": "Search infrastructure for AI",
+  "homepage": "https://www.trychroma.com/",
+  "topics": [
+    "agents",
+    "ai",
+    "ai-agents",
+    "database",
+    "rust",
+    "rust-lang"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-11T21:11:13Z",
+  "updatedAt": "2026-12-13T17:16:53Z",
+  "createdAt": "2022-10-05T17:58:44Z",
+  "latestRelease": "1.5.9",
+  "latestReleaseAt": "2026-05-05T05:55:40Z",
+  "defaultBranch": "main"
+}

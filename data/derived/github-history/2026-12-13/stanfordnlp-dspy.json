@@ -1,0 +1,21 @@
+{
+  "id": "stanfordnlp-dspy",
+  "fetchedAt": "2026-12-13T20:33:33.272Z",
+  "stars": 39509,
+  "forks": 3616,
+  "watchers": 216,
+  "openIssues": 938,
+  "language": "Python",
+  "license": "MIT",
+  "description": "DSPy: The framework for programming—not prompting—language models",
+  "homepage": "https://dspy.ai",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-13T14:12:36Z",
+  "updatedAt": "2026-12-13T20:21:11Z",
+  "createdAt": "2023-01-09T21:01:51Z",
+  "latestRelease": "3.5.0",
+  "latestReleaseAt": "2026-11-10T16:25:47Z",
+  "defaultBranch": "main"
+}

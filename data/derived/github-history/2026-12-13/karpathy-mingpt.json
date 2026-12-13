@@ -1,0 +1,21 @@
+{
+  "id": "karpathy-mingpt",
+  "fetchedAt": "2026-12-13T20:33:34.150Z",
+  "stars": 25104,
+  "forks": 3335,
+  "watchers": 268,
+  "openIssues": 83,
+  "language": "Python",
+  "license": "MIT",
+  "description": "A minimal PyTorch re-implementation of the OpenAI GPT (Generative Pretrained Transformer) training",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2024-08-15T04:09:40Z",
+  "updatedAt": "2026-12-13T17:45:29Z",
+  "createdAt": "2020-08-17T07:08:48Z",
+  "latestRelease": null,
+  "latestReleaseAt": null,
+  "defaultBranch": "master"
+}

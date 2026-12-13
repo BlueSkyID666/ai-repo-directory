@@ -1,0 +1,21 @@
+{
+  "id": "lllyasviel-stable-diffusion-webui-forge",
+  "fetchedAt": "2026-12-13T20:33:17.691Z",
+  "stars": 13206,
+  "forks": 1688,
+  "watchers": 126,
+  "openIssues": 1159,
+  "language": "Python",
+  "license": "AGPL-3.0",
+  "description": null,
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2025-07-31T01:33:17Z",
+  "updatedAt": "2026-12-13T19:50:58Z",
+  "createdAt": "2024-01-14T11:39:30Z",
+  "latestRelease": "latest",
+  "latestReleaseAt": "2024-02-05T03:21:31Z",
+  "defaultBranch": "main"
+}

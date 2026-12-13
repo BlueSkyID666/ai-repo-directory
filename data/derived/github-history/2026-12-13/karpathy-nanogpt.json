@@ -1,0 +1,21 @@
+{
+  "id": "karpathy-nanogpt",
+  "fetchedAt": "2026-12-13T20:33:34.405Z",
+  "stars": 65564,
+  "forks": 11263,
+  "watchers": 556,
+  "openIssues": 369,
+  "language": "Python",
+  "license": "MIT",
+  "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
+  "homepage": null,
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2025-11-12T19:52:34Z",
+  "updatedAt": "2026-12-13T19:22:39Z",
+  "createdAt": "2022-12-28T00:51:12Z",
+  "latestRelease": null,
+  "latestReleaseAt": null,
+  "defaultBranch": "master"
+}

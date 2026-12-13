@@ -1,7 +1,7 @@
 {
   "id": "mosaicml-llm-foundry",
-  "fetchedAt": "2026-12-06T14:50:24.362Z",
-  "stars": 4463,
+  "fetchedAt": "2026-12-13T20:33:36.991Z",
+  "stars": 4462,
   "forks": 591,
   "watchers": 48,
   "openIssues": 72,
@@ -19,7 +19,7 @@
   "archived": true,
   "disabled": false,
   "pushedAt": "2026-03-25T17:22:01Z",
-  "updatedAt": "2026-12-06T11:51:13Z",
+  "updatedAt": "2026-12-13T08:19:36Z",
   "createdAt": "2023-04-28T22:33:27Z",
   "latestRelease": null,
   "latestReleaseAt": null,

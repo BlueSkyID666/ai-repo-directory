@@ -1,0 +1,21 @@
+{
+  "id": "anomalyco-opencode",
+  "fetchedAt": "2026-12-13T20:33:09.096Z",
+  "stars": 232824,
+  "forks": 31930,
+  "watchers": 882,
+  "openIssues": 4451,
+  "language": "Rust",
+  "license": "MIT",
+  "description": "The open source coding agent.",
+  "homepage": "https://opencode.ai",
+  "topics": [],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-13T20:32:30Z",
+  "updatedAt": "2026-12-13T20:29:34Z",
+  "createdAt": "2025-04-30T20:08:00Z",
+  "latestRelease": "v2.5.1",
+  "latestReleaseAt": "2026-12-09T20:39:51Z",
+  "defaultBranch": "dev"
+}

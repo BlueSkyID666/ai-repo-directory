@@ -1,0 +1,24 @@
+{
+  "id": "microsoft-playwright-mcp",
+  "fetchedAt": "2026-12-13T20:33:28.000Z",
+  "stars": 40990,
+  "forks": 3598,
+  "watchers": 151,
+  "openIssues": 0,
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "description": "Playwright MCP server",
+  "homepage": "https://www.npmjs.com/package/@playwright/mcp",
+  "topics": [
+    "mcp",
+    "playwright"
+  ],
+  "archived": false,
+  "disabled": false,
+  "pushedAt": "2026-12-11T23:07:44Z",
+  "updatedAt": "2026-12-13T20:25:16Z",
+  "createdAt": "2025-03-21T17:48:36Z",
+  "latestRelease": "v0.0.87",
+  "latestReleaseAt": "2026-12-10T22:52:22Z",
+  "defaultBranch": "main"
+}
